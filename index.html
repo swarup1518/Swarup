@@ -1,1394 +1,1036 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sai Swarup Puvvada Resume</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <style>
-    :root {
-      --bg: #f3f8ff;
-      --paper: #ffffff;
-      --ink: #111827;
-      --muted: #4b5563;
-      --accent: #0ea5e9;
-      --accent-2: #1d4ed8;
-      --line: #dbe7ff;
-      --chip: #eaf4ff;
-      --page-width: 208mm;
-      --page-height: 295mm;
-      --sidebar-width: 64mm;
-      --brand-grad: linear-gradient(135deg, #06b6d4 0%, #1d4ed8 100%);
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swarup - My Digital Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Orbitron:wght@600;700;800&family=Outfit:wght@200;300;400;500;600&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Standard favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- For older browsers (.ico file) -->
+    <link rel="shortcut icon" href="images/favicon.png">
+
+    <!-- For Apple/iOS -->
+    <link rel="apple-touch-icon" href="images/favicon.png">
+
+    <!-- For Android/Chrome -->
+    <link rel="manifest" href="site.webmanifest">
 
-    @page {
-      size: A4;
-      margin: 0;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
-    body {
-      margin: 0;
-      padding: 0;
-      background:
-        radial-gradient(circle at top left, rgba(6, 182, 212, 0.12), transparent 34%),
-        radial-gradient(circle at right 18%, rgba(29, 78, 216, 0.1), transparent 30%),
-        linear-gradient(135deg, #f8fbff 0%, #eef5ff 100%);
-      color: var(--ink);
-      font-family: "Inter", "Poppins", "Segoe UI", sans-serif;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-
-    body {
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-
-    .page {
-      width: var(--page-width);
-      min-height: var(--page-height);
-      margin: 0 auto;
-      background: var(--paper);
-      display: grid;
-      grid-template-columns: var(--sidebar-width) 1fr;
-      position: relative;
-      padding-bottom: 20px;
-      box-shadow: 0 14px 36px rgba(30, 64, 175, 0.14);
-      overflow: hidden;
-    }
-
-    .page:last-of-type {
-      margin-bottom: 0;
-    }
-
-    .sidebar {
-      background: linear-gradient(180deg, #0b1f3a 0%, #0a1730 100%);
-      color: #f8fafc;
-      padding: 24px 20px 28px;
-      border-right: 1px solid rgba(147, 197, 253, 0.25);
-    }
-
-    .content {
-      padding: 24px 24px 28px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, rgba(6, 182, 212, 0.14), rgba(29, 78, 216, 0.14));
-      border: 1px solid rgba(29, 78, 216, 0.2);
-      color: #eff6ff;
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      font-weight: 700;
-    }
-
-    .eyebrow-role {
-      padding: 8px 12px;
-      font-size: 11.2px;
-      line-height: 1.4;
-      letter-spacing: 0.01em;
-      text-transform: none;
-      font-weight: 800;
-      border-color: rgba(125, 211, 252, 0.78);
-      background: linear-gradient(135deg, rgba(14, 165, 233, 0.38), rgba(37, 99, 235, 0.4));
-      box-shadow:
-        0 6px 14px rgba(14, 165, 233, 0.3),
-        inset 0 1px 0 rgba(255, 255, 255, 0.24);
-      white-space: nowrap;
-    }
-
-    h1 {
-      margin: 16px 0 8px;
-      font-size: 31px;
-      line-height: 1.05;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-
-    .title {
-      margin: 0 0 18px;
-      color: #dbeafe;
-      font-size: 13px;
-      line-height: 1.5;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .contact-list,
-    .plain-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .contact-list li,
-    .plain-list li {
-      margin: 0 0 6px;
-      font-size: 11px;
-      line-height: 1.3;
-    }
-
-    .social-links {
-      margin-top: 8px;
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .social-link {
-      width: 24px;
-      height: 24px;
-      border-radius: 999px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(248, 250, 252, 0.16);
-      border: 1px solid rgba(248, 250, 252, 0.7);
-      color: #ffffff;
-      text-decoration: none;
-      box-shadow: 0 4px 10px rgba(248, 250, 252, 0.2);
-    }
-
-    .social-link svg {
-      width: 12px;
-      height: 12px;
-      fill: currentColor;
-    }
-
-    .languages-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .sidebar .languages-list li {
-      padding-left: 0;
-      margin: 0;
-      display: inline-flex;
-      align-items: center;
-    }
-
-    .sidebar .languages-list li::before {
-      content: none;
-    }
-
-    .sidebar .plain-list li {
-      position: relative;
-      padding-left: 14px;
-      margin: 0 0 6px;
-    }
-
-    .sidebar .plain-list li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 4px;
-      width: 7px;
-      height: 7px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, #f8fafc 0%, #7dd3fc 100%);
-      box-shadow:
-        0 0 0 2px rgba(125, 211, 252, 0.18),
-        0 0 8px rgba(125, 211, 252, 0.32);
-    }
-
-    .cert-code {
-      display: inline-block;
-      margin-right: 4px;
-      padding: 1px 5px;
-      border-radius: 999px;
-      font-size: 8px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      color: #e0f2fe;
-      background: rgba(14, 165, 233, 0.22);
-      border: 1px solid rgba(125, 211, 252, 0.55);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
-      vertical-align: middle;
-    }
-
-    .sidebar .education-list li {
-      padding-left: 0;
-    }
-
-    .sidebar .education-list li::before {
-      content: none;
-    }
-
-    .sidebar .visa-list li {
-      padding-left: 0;
-    }
-
-    .sidebar .visa-list li::before {
-      content: none;
-    }
-
-    .sidebar .cert-list li {
-      padding-left: 0;
-      white-space: nowrap;
-      font-size: 10px;
-      line-height: 1.2;
-    }
-
-    .sidebar .cert-list li::before {
-      content: none;
-    }
-
-    .sidebar .hobby-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 6px;
-    }
-
-    .sidebar .hobby-grid li {
-      padding: 5px 8px;
-      margin: 0;
-      border-radius: 999px;
-      border: 1px solid rgba(191, 219, 254, 0.55);
-      font-size: 9.5px;
-      line-height: 1.2;
-      text-align: center;
-      color: #eff6ff;
-      box-shadow: 0 4px 10px rgba(30, 64, 175, 0.22);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      background: linear-gradient(135deg, rgba(14, 165, 233, 0.5), rgba(37, 99, 235, 0.42));
-    }
-
-    .sidebar .hobby-grid li::before {
-      content: none;
-    }
-
-    .sidebar .hobby-grid li:nth-child(5n + 1) {
-      background: linear-gradient(135deg, rgba(6, 182, 212, 0.56), rgba(14, 165, 233, 0.45));
-    }
-
-    .sidebar .hobby-grid li:nth-child(5n + 2) {
-      background: linear-gradient(135deg, rgba(59, 130, 246, 0.56), rgba(37, 99, 235, 0.46));
-    }
-
-    .sidebar .hobby-grid li:nth-child(5n + 3) {
-      background: linear-gradient(135deg, rgba(20, 184, 166, 0.56), rgba(14, 165, 233, 0.45));
-    }
-
-    .sidebar .hobby-grid li:nth-child(5n + 4) {
-      background: linear-gradient(135deg, rgba(99, 102, 241, 0.56), rgba(37, 99, 235, 0.45));
-    }
-
-    .sidebar .hobby-grid li:nth-child(5n + 5) {
-      background: linear-gradient(135deg, rgba(14, 116, 144, 0.6), rgba(29, 78, 216, 0.45));
-    }
-
-    .sidebar-section {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px solid rgba(219, 234, 254, 0.22);
-    }
-
-    .sidebar-section h2,
-    .content h2 {
-      margin: 0 0 12px;
-      font-size: 12px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      position: relative;
-      padding-left: 12px;
-    }
-
-    .sidebar-section h2::before,
-    .content h2::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 2px;
-      bottom: 2px;
-      width: 4px;
-      border-radius: 999px;
-      background: var(--brand-grad);
-    }
-
-    .sidebar-section h2 {
-      color: #bfdbfe;
-    }
-
-    .content h2 {
-      margin: 0 0 10px;
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: #1d4ed8;
-    }
-
-    .skill-group {
-      margin-bottom: 10px;
-    }
-
-    .skill-group strong {
-      display: block;
-      margin-bottom: 7px;
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #d7ebe7;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .chip {
-      display: inline-block;
-      padding: 4px 7px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 10px;
-      line-height: 1.2;
-    }
-
-    .hero {
-      display: block;
-      margin-bottom: 14px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .hero-stat {
-      width: 100%;
-      min-width: 0;
-      margin-left: 0;
-      padding: 14px 16px;
-      border-radius: 18px;
-      background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(29, 78, 216, 0.16));
-      border: 1px solid rgba(29, 78, 216, 0.2);
-      text-align: center;
-    }
-
-    .hero-stat .big {
-      display: block;
-      font-size: 24px;
-      font-weight: 800;
-      color: #1d4ed8;
-      line-height: 1;
-    }
-
-    .hero-stat .small {
-      display: block;
-      margin-top: 6px;
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--muted);
-      line-height: 1.35;
-    }
-
-    .summary {
-      margin-bottom: 14px;
-      font-size: 12px;
-      line-height: 1.55;
-      color: #334155;
-    }
-
-    .hero-copy {
-      margin-bottom: 10px;
-    }
-
-    .impact-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin: 0 0 16px;
-    }
-
-    .impact-card {
-      padding: 10px 12px;
-      border-radius: 16px;
-      background: #faf7f1;
-      border: 1px solid #e7dece;
-    }
-
-    .impact-card strong {
-      display: block;
-      font-size: 18px;
-      color: var(--accent-2);
-      line-height: 1.1;
-    }
-
-    .impact-card span {
-      display: block;
-      margin-top: 5px;
-      font-size: 10px;
-      line-height: 1.4;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .experience-item,
-    .project-item {
-      position: relative;
-      margin-bottom: 14px;
-      padding-left: 18px;
-    }
-
-    .experience-item::before,
-    .project-item::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 6px;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #2563eb;
-      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.16);
-    }
-
-    .role-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      align-items: baseline;
-      margin-bottom: 2px;
-    }
-
-    .role {
-      font-size: 16px;
-      font-weight: 800;
-      line-height: 1.2;
-    }
-
-    .date {
-      font-size: 11px;
-      font-weight: 700;
-      color: #1d4ed8;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .company {
-      margin-bottom: 6px;
-      font-size: 12px;
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    .detail-list {
-      margin: 0;
-      padding-left: 16px;
-    }
-
-    .detail-list li {
-      margin-bottom: 4px;
-      font-size: 10.5px;
-      line-height: 1.3;
-      color: #334155;
-    }
-
-    .project-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-    }
-
-    .project-item {
-      margin: 0;
-      padding: 12px 12px 12px 18px;
-      border-radius: 16px;
-      background: linear-gradient(180deg, #f8fbff 0%, #edf4ff 100%);
-      border: 1px solid #dbeafe;
-      min-height: 104px;
-    }
-
-    .project-item h3,
-    .education h3 {
-      margin: 0 0 4px;
-      font-size: 11px;
-      line-height: 1.2;
-    }
-
-    .project-item p,
-    .education p {
-      margin: 0;
-      font-size: 10px;
-      line-height: 1.35;
-      color: #334155;
-    }
-
-    .education {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 14px;
-      background: #f6faff;
-      border: 1px solid #dbeafe;
-    }
-
-    .page-footer {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0 12px;
-      font-size: 9px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: #334155;
-      background: linear-gradient(90deg, #eef5ff 0%, #f6faff 100%);
-      border-top: 1px solid #dbeafe;
-    }
-
-    .second-page {
-      grid-template-columns: var(--sidebar-width) 1fr;
-    }
-
-    .second-content {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .second-content section {
-      margin: 0;
-    }
-
-    .second-content .project-grid {
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-
-    .second-content .project-item {
-      min-height: 116px;
-    }
-
-    .second-content .education {
-      margin-top: 0;
-      margin-bottom: 2px;
-    }
-
-    .second-content .metric-grid {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 9px;
-      margin-bottom: 2px;
-    }
-
-    .sidebar-compact {
-      padding-top: 26px;
-    }
-
-    .section-card {
-      margin-bottom: 10px;
-      padding: 12px 13px;
-      border-radius: 16px;
-      background: linear-gradient(180deg, #f9fcff 0%, #edf4ff 100%);
-      border: 1px solid #dbeafe;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      box-shadow: 0 6px 14px rgba(30, 64, 175, 0.08);
-    }
-
-    .section-card h3,
-    .metric-card h3,
-    .mini-card h3 {
-      margin: 0 0 6px;
-      font-size: 12px;
-      line-height: 1.25;
-      color: var(--ink);
-    }
-
-    .section-card p,
-    .mini-card p {
-      margin: 0;
-      font-size: 10.5px;
-      line-height: 1.4;
-      color: #334155;
-    }
-
-    .sample-note {
-      display: block;
-      margin-top: auto;
-      padding: 7px 9px;
-      min-height: auto;
-      border-radius: 8px;
-      background: #eff6ff;
-      border-left: 4px solid #1d4ed8;
-      font-size: 9.5px;
-      line-height: 1.3;
-      color: #1e3a8a;
-      text-transform: none;
-      letter-spacing: 0.01em;
-    }
-
-    .hl-title {
-      margin-bottom: 4px;
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: #1e3a8a;
-    }
-
-    .hl-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 5px;
-      margin-bottom: 2px;
-    }
-
-    .hl-row:last-child {
-      margin-bottom: 0;
-    }
-
-    .hl-icon {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 24px;
-      height: 18px;
-      padding: 0 6px;
-      border-radius: 999px;
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      color: #1e3a8a;
-      background: #dbeafe;
-      border: 1px solid #bfdbfe;
-      line-height: 1;
-    }
-
-    .hl-icon.ig {
-      background: #ecfeff;
-      border-color: #a5f3fc;
-      color: #0e7490;
-    }
-
-    .hl-icon.fb {
-      background: #dbeafe;
-      border-color: #bfdbfe;
-      color: #1d4ed8;
-    }
-
-    .hl-icon.web {
-      background: #eff6ff;
-      border-color: #bfdbfe;
-      color: #1e40af;
-    }
-
-    .hl-row span:last-child {
-      flex: 1;
-    }
-
-    .metric-grid,
-    .mini-grid,
-    .project-grid-wide {
-      display: grid;
-      gap: 12px;
-    }
-
-    .metric-grid {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .metric-card {
-      padding: 12px 10px;
-      border-radius: 14px;
-      background: linear-gradient(180deg, #0b1f3a 0%, #0a1730 100%);
-      border: 1px solid rgba(147, 197, 253, 0.28);
-      text-align: center;
-      box-shadow: 0 8px 18px rgba(10, 23, 48, 0.35);
-    }
-
-    .metric-card strong {
-      display: block;
-      font-size: 18px;
-      font-weight: 900;
-      line-height: 1.1;
-      color: #f8fafc;
-      letter-spacing: 0.02em;
-    }
-
-    .metric-card span {
-      display: block;
-      margin-top: 4px;
-      font-size: 9px;
-      line-height: 1.3;
-      color: #bfdbfe;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      font-weight: 700;
-    }
-
-    .two-column {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 14px;
-    }
-
-    .project-grid-wide {
-      grid-template-columns: repeat(2, 1fr);
-      margin-bottom: 16px;
-    }
-
-    .mini-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-
-    .mini-card {
-      padding: 14px 16px;
-      border-radius: 16px;
-      background: #f8fbff;
-      border: 1px solid #dbeafe;
-    }
-
-    .content-list {
-      margin: 0;
-      padding-left: 16px;
-    }
-
-    .content-list li {
-      margin-bottom: 4px;
-      font-size: 10.5px;
-      line-height: 1.35;
-      color: #334155;
-    }
-
-    .architecture-highlights .content-list {
-      padding-left: 14px;
-    }
-
-    .architecture-highlights .content-list li {
-      margin-bottom: 2px;
-      font-size: 10.1px;
-      line-height: 1.28;
-    }
-
-    .activity-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 7px;
-    }
-
-    .activity-chip {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 5px 6px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, rgba(14, 165, 233, 0.16), rgba(37, 99, 235, 0.16));
-      border: 1px solid rgba(147, 197, 253, 0.55);
-      font-size: 8px;
-      font-weight: 700;
-      line-height: 1.1;
-      color: #1e3a8a;
-      text-align: center;
-      white-space: nowrap;
-      box-shadow: 0 4px 10px rgba(30, 64, 175, 0.12);
-    }
-
-    .core-skills-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 11px;
-      align-items: stretch;
-      perspective: 1000px;
-    }
-
-    .skill-tile {
-      --tone-1: #06b6d4;
-      --tone-2: #1d4ed8;
-      position: relative;
-      overflow: hidden;
-      padding: 11px 10px 10px;
-      border-radius: 15px;
-      background: linear-gradient(165deg, #0f1f3d 0%, #142b52 55%, #0f2344 100%);
-      border: 1px solid color-mix(in srgb, var(--tone-1) 45%, #1e3a8a);
-      box-shadow:
-        0 10px 20px rgba(2, 6, 23, 0.35),
-        0 3px 8px rgba(2, 6, 23, 0.2),
-        inset 0 1px 0 rgba(255, 255, 255, 0.1);
-      min-height: 0;
-      height: 100%;
-      transform-style: preserve-3d;
-      transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
-    }
-
-    .skill-tile::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 0;
-      height: 4px;
-      background: linear-gradient(90deg, var(--tone-1), var(--tone-2));
-      box-shadow: 0 0 12px color-mix(in srgb, var(--tone-2) 34%, transparent);
-    }
-
-    .skill-tile::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(120deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.06) 40%, rgba(255, 255, 255, 0) 62%),
-        radial-gradient(circle at 88% 14%, color-mix(in srgb, var(--tone-1) 32%, #0f172a) 0%, rgba(255, 255, 255, 0) 42%);
-      pointer-events: none;
-      opacity: 0.9;
-    }
-
-    .skill-tile:hover {
-      transform: translateY(-2px) rotateX(0.5deg);
-      border-color: color-mix(in srgb, var(--tone-1) 66%, #93c5fd);
-      box-shadow:
-        0 14px 24px rgba(2, 6, 23, 0.42),
-        0 6px 12px rgba(2, 6, 23, 0.3),
-        inset 0 1px 0 rgba(255, 255, 255, 0.14);
-    }
-
-    .skill-tile h3 {
-      display: inline-block;
-      margin: 0 0 6px;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: color-mix(in srgb, var(--tone-1) 28%, #0f172a);
-      border: 1px solid color-mix(in srgb, var(--tone-1) 58%, #0f172a);
-      font-size: 9.6px;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: #e0f2fe;
-      line-height: 1.3;
-      font-weight: 800;
-    }
-
-    .skill-tile ul {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .skill-tile li {
-      position: relative;
-      margin: 0 0 3px;
-      padding-left: 10px;
-      font-size: 9.2px;
-      line-height: 1.34;
-      color: #dbeafe;
-      font-weight: 500;
-    }
-
-    .skill-tile li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 5px;
-      width: 5px;
-      height: 5px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--tone-1), var(--tone-2));
-      box-shadow: 0 0 0 2px color-mix(in srgb, var(--tone-1) 24%, #0f172a);
-    }
-
-    .skill-tile li:last-child {
-      margin-bottom: 0;
-    }
-
-    .tone-cyan {
-      --tone-1: #06b6d4;
-      --tone-2: #0ea5e9;
-    }
-
-    .tone-blue {
-      --tone-1: #3b82f6;
-      --tone-2: #1d4ed8;
-    }
-
-    .tone-indigo {
-      --tone-1: #6366f1;
-      --tone-2: #2563eb;
-    }
-
-    .tone-sky {
-      --tone-1: #0ea5e9;
-      --tone-2: #0284c7;
-    }
-
-    .tone-teal {
-      --tone-1: #14b8a6;
-      --tone-2: #0ea5e9;
-    }
-
-    @media (max-width: 640px) {
-      .core-skills-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .skill-tile {
-        min-height: 0;
-        transform: none;
-      }
-    }
-
-    .section-title {
-      margin: 0 0 12px;
-      font-size: 12px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: #1d4ed8;
-    }
-
-    .profile-photo-wrapper {
-      width: 100%;
-      margin: 0 0 14px 0;
-      padding: 0;
-      background: rgba(14, 165, 233, 0.08);
-      border: 2px solid #bfdbfe;
-      border-radius: 14px;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(30, 64, 175, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-
-    .profile-photo {
-      width: 100%;
-      height: 160px;
-      border: none;
-      border-radius: 10px;
-      object-fit: cover;
-      display: block;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-
-    @media print {
-      html,
-      body {
-        display: block;
-        padding: 0;
-        background: none;
-        gap: 0;
-      }
-
-      .page {
-        width: var(--page-width);
-        height: var(--page-height);
-        min-height: var(--page-height);
-        margin: 0;
-        box-shadow: none;
-        overflow: hidden;
-        break-after: page;
-        page-break-after: always;
-      }
-
-      .page:last-of-type {
-        break-after: auto;
-        page-break-after: auto;
-      }
-
-      .second-page {
-        break-before: page;
-        page-break-before: always;
-      }
-
-      .core-skills-grid {
-        gap: 8px;
-      }
-
-      .skill-tile {
-        min-height: auto;
-        transform: none;
-        box-shadow:
-          0 2px 6px rgba(30, 64, 175, 0.08),
-          inset 0 1px 0 rgba(255, 255, 255, 0.92);
-      }
-    }
-  </style>
 </head>
 <body>
-  <main class="page">
-    <aside class="sidebar">
-      <h1>Sai Swarup<br>Puvvada</h1>
-
-      <div class="profile-photo-wrapper">
-        <img src="swarup.jpg" alt="Sai Swarup Puvvada" class="profile-photo">
-      </div>
-
-      <span class="eyebrow eyebrow-role">AI-Enabled DevOps Engineer<br>SRE and Platform Specialist</span>
-
-      <section>
-        <h2>Contact</h2>
-        <ul class="contact-list">
-          <li>Phone: +91 99630 11234</li>
-          <li>Email: swarup.puvvada@gmail.com</li>
-          <li>Location: Hyderabad, India</li>
-        </ul>
-        <div class="social-links">
-          <a class="social-link" href="https://github.com/swarup1518/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8a10.2 10.2 0 0 0-3.23 19.88c.51.09.7-.22.7-.5v-1.78c-2.86.62-3.46-1.22-3.46-1.22-.46-1.17-1.13-1.48-1.13-1.48-.93-.63.07-.62.07-.62 1.03.08 1.57 1.06 1.57 1.06.92 1.57 2.41 1.11 3 .85.09-.66.36-1.11.65-1.36-2.29-.26-4.7-1.14-4.7-5.1 0-1.13.4-2.05 1.06-2.78-.11-.26-.46-1.3.1-2.71 0 0 .86-.28 2.82 1.06a9.78 9.78 0 0 1 5.14 0c1.96-1.34 2.82-1.06 2.82-1.06.56 1.41.21 2.45.1 2.71.66.73 1.06 1.65 1.06 2.78 0 3.97-2.42 4.84-4.72 5.09.37.31.7.93.7 1.88v2.79c0 .28.18.6.71.5A10.2 10.2 0 0 0 12 1.8z"/></svg>
-          </a>
-          <a class="social-link" href="http://www.swarup.site/" target="_blank" rel="noopener noreferrer" aria-label="Website" title="Website">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm6.92 9h-3.06a15.96 15.96 0 0 0-1.01-5.03A8.04 8.04 0 0 1 18.92 11zM12 4.04c.88 1.08 1.59 3.04 1.86 5.96h-3.72C10.41 7.08 11.12 5.12 12 4.04zM5.08 13h3.06c.13 1.86.5 3.62 1.01 5.03A8.04 8.04 0 0 1 5.08 13zm3.06-2H5.08a8.04 8.04 0 0 1 4.07-5.03A15.96 15.96 0 0 0 8.14 11zM12 19.96c-.88-1.08-1.59-3.04-1.86-5.96h3.72c-.27 2.92-.98 4.88-1.86 5.96zM14.86 13h3.06a8.04 8.04 0 0 1-4.07 5.03c.51-1.41.88-3.17 1.01-5.03z"/></svg>
-          </a>
-          <a class="social-link" href="https://www.linkedin.com/in/swarupsai/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5A1.56 1.56 0 1 1 6.93 5.4a1.56 1.56 0 0 1 .01 3.1zM5.53 9.74h2.82V18H5.53zm4.6 0h2.7v1.13h.04c.38-.71 1.3-1.46 2.68-1.46 2.87 0 3.4 1.88 3.4 4.33V18h-2.82v-3.76c0-.9-.02-2.06-1.25-2.06-1.26 0-1.45.98-1.45 2v3.82h-2.82z"/></svg>
-          </a>
-          <a class="social-link" href="https://www.facebook.com/swarup.puvvada.5" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 22v-8.2h2.8l.42-3.2h-3.22V8.56c0-.93.27-1.56 1.6-1.56h1.7V4.14c-.3-.04-1.3-.14-2.48-.14-2.45 0-4.12 1.45-4.12 4.22v2.38H7.2v3.2h2.7V22z"/></svg>
-          </a>
-          <a class="social-link" href="https://www.instagram.com/swarup_puvvada/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 1.8A3.7 3.7 0 0 0 3.8 7.5v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7zm9.35 1.4a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05zM12 6.7A5.3 5.3 0 1 1 6.7 12 5.3 5.3 0 0 1 12 6.7zm0 1.8A3.5 3.5 0 1 0 15.5 12 3.5 3.5 0 0 0 12 8.5z"/></svg>
-          </a>
-        </div>
-      </section>
-
-      <section class="sidebar-section">
-        <h2>Education</h2>
-        <ul class="plain-list education-list">
-          <li>Bachelor of Science (B.Sc)</li>
-          <li>B.V.R.I.C.E, Bhimavaram</li>
-        </ul>
-      </section>
-
-      <section class="sidebar-section">
-        <h2>Certifications</h2>
-        <ul class="plain-list cert-list">
-          <li><span class="cert-code">AI-102</span>: Azure AI Engineer Associate</li>
-          <li><span class="cert-code">AI-900</span>: Azure AI Fundamentals</li>
-          <li><span class="cert-code">GH-300</span>: GitHub Advanced Security</li>
-          <li><span class="cert-code">GH-200</span>: GitHub Copilot</li>
-          <li><span class="cert-code">GH-900</span>: GitHub Foundations</li>
-        </ul>
-      </section>
-
-      <section class="sidebar-section">
-        <h2>Languages</h2>
-        <ul class="plain-list languages-list">
-          <li>English</li>
-          <li>Hindi</li>
-          <li>Telugu</li>
-        </ul>
-      </section>
-
-      <section class="sidebar-section">
-        <h2>Hobbies</h2>
-        <ul class="plain-list hobby-grid">
-          <li>Building apps</li>
-          <li>Blogging </li>
-          <li>Numismatics </li>
-          <li>Travelling </li>
-          <li>Film Making </li>
-          <li>Youtube </li>
-          <li>Numismatics </li>
-          <li>Cooking </li> 
-
-        </ul>
-      </section>
-
-      <section class="sidebar-section">
-        <h2>Visa</h2>
-        <ul class="plain-list visa-list">
-          <li>US B1 Visa (Valid till 2030)</li>
-        </ul>
-      </section>
-
-    </aside>
-
-    <section class="content">
-      <div class="hero">
-        <div class="hero-copy">
-          <h2>Profile</h2>
-          <p class="summary">
-            AI-Enabled DevOps & Site Reliability Engineer with 15+ years of experience in building and operating scalable, secure, and highly available cloud platforms on Microsoft Azure. Strong expertise in Kubernetes (AKS), Infrastructure as Code (Terraform, Bicep), and CI/CD automation using Azure DevOps and GitHub Actions. Experienced in implementing SRE practices, observability solutions, and platform engineering initiatives for enterprise-scale systems. Skilled in designing Azure Landing Zones, multi-region architectures, and cost-optimized solutions. Familiar with leveraging AI capabilities to enhance monitoring, automation, and operational efficiency in modern cloud environments.
-          </p>
-        </div>
-        <div class="hero-stat">
-          <span class="big">15 Years Experience</span>
-          <span class="small">in DevOps, Site Reliability, and Platform Engineering</span>
-        </div>
-      </div>
-
-      <section>
-        <h2>Professional Experience</h2>
-
-        <article class="experience-item">
-          <div class="role-row">
-            <div class="role">DevOps Lead</div>
-            <div class="date">Jan 2017 - Present</div>
-          </div>
-          <div class="company">Applied Information Sciences, Hyderabad | Clients: GEICO, Windcreek & FM</div>
-          <ul class="detail-list">
-            <li>Led DevOps and SRE initiatives for large-scale Azure-based SaaS applications.</li>
-            <li>Designed and implemented Azure Landing Zones for standardized and governed environments.</li>
-            <li>Built and managed Kubernetes (AKS) clusters for microservices architecture using Helm.</li>
-            <li>Implemented Infrastructure as Code using Terraform and Bicep.</li>
-            <li>Designed multi-region highly available cloud architectures.</li>
-            <li>Developed CI/CD pipelines using Azure DevOps and GitHub Actions.</li>
-            <li>Led migration of applications from on-premises environments to Azure cloud.</li>
-            <li>Conducted proof-of-concept for migrating CI/CD pipelines to GitHub Actions.</li>
-            <li>Improved observability with Prometheus, Grafana, Splunk, and Dynatrace.</li>
-            <li>Led incident management and improved reliability and MTTR.</li>
-          </ul>
-        </article>
-
-        <article class="experience-item">
-          <div class="role-row">
-            <div class="role">Senior Server Administrator</div>
-            <div class="date">Dec 2015 - Jan 2017</div>
-          </div>
-          <div class="company">NTT Data Global Delivery Services | Client: Morgan Stanley</div>
-          <ul class="detail-list">
-            <li>Supported cloud and hybrid environments with focus on Azure adoption.</li>
-            <li>Applied monitoring, alerting, and incident response practices.</li>
-            <li>Improved system reliability through proactive monitoring and tuning.</li>
-            <li>Managed IIS applications hosted on virtualized and cloud environments.</li>
-            <li>Handled production incidents ensuring SLA compliance.</li>
-          </ul>
-        </article>
-
-        <article class="experience-item">
-          <div class="role-row">
-            <div class="role">System Administrator</div>
-            <div class="date">May 2011 - Dec 2015</div>
-          </div>
-          <div class="company">Pike Solutions, Hyderabad | Client: EDF Energy</div>
-          <ul class="detail-list">
-            <li>Managed on-premises Windows Server environments and IIS-hosted applications.</li>
-            <li>Supported Linux servers and AWS-based workloads for operations and troubleshooting.</li>
-            <li>Performed patching, upgrades, and infrastructure maintenance.</li>
-            <li>Managed Active Directory and user access operations.</li>
-            <li>Monitored systems and resolved infrastructure issues.</li>
-            <li>Provided 24x7 production and infrastructure support.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section>
-        <h2>Core Technology Snapshot</h2>
-        <div class="metric-grid">
-          <article class="metric-card">
-            <strong>Cloud Architecture</strong>
-            <span>AZURE • AKS • LANDING ZONES</span>
-          </article>
-          <article class="metric-card">
-            <strong>CI/CD</strong>
-            <span>ADO • GITHUB ACTIONS</span>
-          </article>
-          <article class="metric-card">
-            <strong>IaC</strong>
-            <span>TERRAFORM • BICEP</span>
-          </article>
-          <article class="metric-card">
-            <strong>AI</strong>
-            <span>AZURE OPENAI • GEN AI • AI-OPS • MLOPS</span>
-          </article>
-        </div>
-      </section>
-
-    </section>
-
-    <div class="page-footer">
-      <span>Sai Swarup Puvvada Resume</span>
-      <span>Page 1 of 2</span>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-ring"></div>
+        <div class="loading-text">Loading My Profile</div>
     </div>
-  </main>
 
-  <main class="page second-page">
-    <aside class="sidebar sidebar-compact">
-      <span class="eyebrow">Platform Excellence</span>
-      <h1>Portfolio</h1>
-      <p class="title">Cloud Delivery<br>Reliability and Scale</p>
-
-      <section class="sidebar-section">
-        <h2>AI and Automation Contribution</h2>
-        <ul class="plain-list">
-          <li>AI-assisted monitoring insights and anomaly detection support</li>
-          <li>AI-guided operational automation and runbook acceleration</li>
-          <li>AI-assisted summaries for incident trends and response actions</li>
-          <li>Exposure to Azure AI Services and Azure OpenAI capabilities</li>
-        </ul>
-      </section>
-
-      <section class="sidebar-section">
-        <h2>Platforms</h2>
-        <ul class="plain-list">
-          <li>Microsoft Azure (IaaS and PaaS)</li>
-          <li>Kubernetes (AKS) and Docker workloads</li>
-          <li>IaC with Terraform and Bicep</li>
-          <li>CI/CD with Azure DevOps and GitHub Actions</li>
-          <li>Observability with Prometheus, Grafana, Splunk, and Dynatrace</li>
-        </ul>
-      </section>
-
-      <section class="sidebar-section">
-        <h2>Key Achievements</h2>
-        <ul class="plain-list">
-          <li>Designed Azure Landing Zones for scale and governance</li>
-          <li>Built AKS platforms for resilient deployments</li>
-          <li>Reduced MTTR through observability and automation</li>
-          <li>Implemented IaC for consistent environments</li>
-          <li>Led on-premises to Azure migration initiatives</li>
-          <li>Delivered CI/CD migration POC from Azure DevOps to GitHub Actions</li>
-          <li>Improved developer productivity via platform engineering</li>
-        </ul>
-      </section>
-
-    </aside>
-
-    <section class="content second-content">
-      <section>
-        <h2>Core Skills</h2>
-        <div class="core-skills-grid">
-          <article class="skill-tile tone-cyan">
-            <h3>Cloud &amp; Architecture</h3>
-            <ul>
-              <li>Microsoft Azure (IaaS, PaaS)</li>
-              <li>AWS</li>
-              <li>GCP</li>
-              <li>Azure Landing Zones</li>
-              <li>Multi-Region Architecture</li>
-              <li>High Availability</li>
-              <li>Cost Optimization</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-blue">
-            <h3>DevOps &amp; CI/CD</h3>
-            <ul>
-              <li>Azure DevOps</li>
-              <li>GitHub Actions</li>
-              <li>CI/CD Pipelines</li>
-              <li>Release Automation</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-indigo">
-            <h3>Site Reliability Engineering</h3>
-            <ul>
-              <li>SLA/SLO/SLI</li>
-              <li>Incident Management</li>
-              <li>Root Cause Analysis</li>
-              <li>Chaos Engineering</li>
-              <li>Disaster Recovery</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-cyan">
-            <h3>Monitoring &amp; Observability</h3>
-            <ul>
-              <li>Prometheus</li>
-              <li>Grafana</li>
-              <li>Splunk</li>
-              <li>Dynatrace</li>
-              <li>Azure Application Insights</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-teal">
-            <h3>Containers &amp; Orchestration</h3>
-            <ul>
-              <li>Docker</li>
-              <li>Kubernetes (AKS)</li>
-              <li>Helm</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-sky">
-            <h3>Infrastructure as Code</h3>
-            <ul>
-              <li>Terraform</li>
-              <li>Bicep</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-indigo">
-            <h3>DevSecOps &amp; Security</h3>
-            <ul>
-              <li>GitHub Advanced Security</li>
-              <li>Secure CI/CD</li>
-              <li>Secret Management</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-sky">
-            <h3>AI &amp; MLOps (Exposure)</h3>
-            <ul>
-              <li>Azure AI Services</li>
-              <li>Azure OpenAI</li>
-              <li>AI-assisted automation</li>
-              <li>MLOps concepts</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-teal">
-            <h3>Operating Systems</h3>
-            <ul>
-              <li>Windows</li>
-              <li>Linux</li>
-            </ul>
-          </article>
-          <article class="skill-tile tone-blue">
-            <h3>Automation &amp; Scripting</h3>
-            <ul>
-              <li>PowerShell</li>
-              <li>Python</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="architecture-highlights">
-        <h2>Architecture Highlights</h2>
-        <ul class="content-list">
-          <li>Designed and implemented Azure Landing Zones enabling secure, scalable, and governed cloud environments.</li>
-          <li>Architected multi-region Azure infrastructure ensuring high availability and fault tolerance.</li>
-          <li>Built and standardized enterprise CI/CD architectures using Azure DevOps and GitHub Actions for automated workflows.</li>
-          <li>Led migration strategies from on-premises infrastructure to Azure cloud platforms ensuring minimal downtime and improved scalability.</li>
-          <li>Conducted CI/CD migration POCs from Azure DevOps to GitHub Actions to modernize pipeline ecosystems.</li>
-          <li>Built AKS-based microservices platforms using Helm for scalable and resilient deployments.</li>
-          <li>Implemented Infrastructure as Code using Terraform and Bicep for automated and repeatable provisioning.</li>
-          <li>Utilized Prometheus, Grafana, Splunk, and Dynatrace for monitoring, alerting, and observability.</li>
-          <li>Supported modern cloud architectures including AI-enabled workloads.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Day-to-Day Activities</h2>
-        <div class="activity-grid">
-          <span class="activity-chip">CI/CD Pipelines</span>
-          <span class="activity-chip">Terraform Provisioning</span>
-          <span class="activity-chip">Production Monitoring</span>
-          <span class="activity-chip">AKS Administration</span>
-          <span class="activity-chip">Scrum Calls</span>
-          <span class="activity-chip">Change &amp; Incident Management</span>
-          <span class="activity-chip">Documentation</span>
-          <span class="activity-chip">Cost Optimization</span>
-          <span class="activity-chip">POCs &amp; Evaluations</span>
-          <span class="activity-chip">Migration Activities</span>
-          <span class="activity-chip">Automation &amp; Scripting</span>
-        </div>
-      </section>
-
-    </section>
-
-    <div class="page-footer">
-      <span>Sai Swarup Puvvada Resume</span>
-      <span>Page 2 of 2</span>
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
     </div>
-  </main>
+
+    <!-- Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <div class="header" id="mainHeader">
+            <h1 class="brand-name" aria-label="Swarup Puvvada">
+                <svg class="brand-wordmark" viewBox="0 0 860 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="wordmarkGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#75ecff"/>
+                            <stop offset="55%" style="stop-color:#f7fbff"/>
+                            <stop offset="100%" style="stop-color:#f08de9"/>
+                        </linearGradient>
+                    </defs>
+                    <text x="430" y="90" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="104" font-style="italic" letter-spacing="1.2" fill="url(#wordmarkGradient)">Swarup Puvvada</text>
+                    <path d="M210 108 C340 142, 560 142, 690 108" fill="none" stroke="url(#wordmarkGradient)" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+                </svg>
+            </h1>
+            <p class="tagline">AI-Enabled DevOps &amp; SRE Engineer | Platform Engineering Specialist</p>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid">
+            <div class="menu-item initial-load" data-section="introduction">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-circle-info"></i></div>
+                <div class="menu-title">Introduction</div>
+            </div>
+            <div class="menu-item initial-load" data-section="services">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-list-check"></i></div>
+                <div class="menu-title">Responsibilities</div>
+            </div>
+            <div class="menu-item initial-load" data-section="gallery">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-microchip"></i></div>
+                <div class="menu-title">Technologies</div>
+            </div>
+            <div class="menu-item initial-load" data-section="testimonials">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></div>
+                <div class="menu-title">Work<br>Experience</div>
+            </div>
+            <div class="menu-item initial-load" data-section="about">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-user-gear"></i></div>
+                <div class="menu-title">About<br>Me</div>
+            </div>
+            <div class="menu-item initial-load" data-section="contact">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-paper-plane"></i></div>
+                <div class="menu-title">Contact</div>
+            </div>
+            <div class="menu-item initial-load" data-url="profile/index.html" data-newtab="true">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-file-lines"></i></div>
+                <div class="menu-title">Resume<br>Download</div>
+            </div>
+            <div class="menu-item initial-load" data-url="https://puchuk.com" data-newtab="true">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-flask-vial"></i></div>
+                <div class="menu-title">Lab</div>
+            </div>
+            <div class="menu-item initial-load" data-url="https://tradingbook.shop" data-newtab="true">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-book-open"></i></div>
+                <div class="menu-title">Trading<br>Book</div>
+            </div>
+            <div class="menu-item initial-load" data-url="cinema.html" data-newtab="true">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-film"></i></div>
+                <div class="menu-title">Cinema</div>
+            </div>
+            <div class="menu-item initial-load" data-url="projects.html" data-newtab="true">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></div>
+                <div class="menu-title">Projects</div>
+            </div>
+            <div class="menu-item initial-load" data-url="https://skilly.site/" data-newtab="true">
+                <div class="menu-badge" aria-hidden="true"><i class="fa-solid fa-compass"></i></div>
+                <div class="menu-title">Blog</div>
+            </div>
+        </div>
+
+        <!-- Content Sections -->
+        <div id="contentArea">
+            <!-- Introduction Section -->
+            <div class="content-section" id="introduction">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>Swarup Puvvada</h3>
+                        <p>AI-Enabled DevOps &amp; SRE Engineer</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+                
+                <!-- Hero Banner -->
+                <div class="intro-hero">
+                    <div class="intro-hero-content">
+                        <span class="intro-badge">15 Years in Cloud &amp; SRE Engineering</span>
+                        <h1 class="intro-headline">I Build <br><span>Secure, Scalable Cloud Platforms</span>for Enterprise Growth</h1>
+                        <p class="intro-subtext">I design and operate enterprise-grade Azure platforms using DevOps, SRE, Kubernetes, Infrastructure as Code, and AI-assisted observability to improve reliability, speed, and operational excellence.</p>
+                        <div class="intro-cta-group">
+                            <button class="intro-cta-primary" onclick="window.location.href='projects.html'">Explore My Work</button>
+                            <button class="intro-cta-secondary" onclick="window.open('profile/index.html', '_blank', 'noopener')">Resume Download</button>
+                        </div>
+                    </div>
+                    <div class="intro-hero-visual">
+                        <div class="intro-floating-card card-1">
+                            <span class="card-icon">🧠</span>
+                            <span class="card-text">AI-Augmented Decisioning & Incident Analysis</span>
+                        </div>
+                        <div class="intro-floating-card card-2">
+                            <span class="card-icon">🏗️</span>
+                            <span class="card-text">Enterprise-Grade Azure Cloud Architecture</span>
+                        </div>
+                        <div class="intro-floating-card card-3">
+                            <span class="card-icon">🔁</span>
+                            <span class="card-text">End-to-End DevOps Automation & Governance</span>
+                        </div>
+                        <div class="intro-orb"></div>
+                    </div>
+                </div>
+
+                <!-- Metrics Strip -->
+                <div class="intro-metrics">
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="15">0</span>
+                        <span class="metric-label">Years in DevOps &amp; SRE</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="3">0</span>
+                        <span class="metric-suffix">+</span>
+                        <span class="metric-label">Enterprise Roles Delivered</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item cert-metric">
+                        <span class="metric-value" data-target="5">0</span>
+                        <span class="metric-suffix">+</span>
+                        <span class="metric-label">Professional Certifications</span>
+                        <div class="cert-popup" role="tooltip">
+                            <p>Azure AI Engineer Associate (AI-102)</p>
+                            <p>Azure AI Fundamentals (AI-900)</p>
+                            <p>GitHub Advanced Security (GH-300)</p>
+                            <p>GitHub Copilot (GH-200)</p>
+                            <p>GitHub Foundations (GH-900)</p>
+                        </div>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value">24x7</span>
+                        <span class="metric-label">Production Reliability Support</span>
+                    </div>
+                </div>
+
+                <!-- Core Values -->
+                <div class="intro-values">
+                    <div class="value-card">
+                        <div class="value-number">01</div>
+                        <h3>Architecture with Purpose</h3>
+                        <p>I build cloud platforms that balance performance, cost efficiency, governance, and long-term maintainability—tailored to business outcomes.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">02</div>
+                        <h3>AI-Enhanced Reliability</h3>
+                        <p>Leveraging Splunk, Dynatrace, and Application Insights, I design intelligent observability frameworks that detect anomalies early and reduce MTTR significantly.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">03</div>
+                        <h3>Automation as a Culture</h3>
+                        <p>From IaC to CI/CD governance, I establish automation-first ecosystems that empower teams, prevent configuration drift, and accelerate innovation.</p>
+                    </div>
+                </div>
+
+                <!-- Tech Stack Preview -->
+                <div class="intro-tech">
+                    <p class="tech-label">Technologies I Master</p>
+                    <div class="tech-marquee">
+                        <div class="tech-track">
+                            <span class="tech-item">Azure</span>
+                            <span class="tech-item">Azure DevOps</span>
+                            <span class="tech-item">GitHub Actions</span>
+                            <span class="tech-item">Terraform</span>
+                            <span class="tech-item">Kubernetes</span>
+                            <span class="tech-item">Docker</span>
+                            <span class="tech-item">Bicep</span>
+                            <span class="tech-item">Dynatrace</span>
+                            <span class="tech-item">Prometheus</span>
+                            <span class="tech-item">Grafana</span>
+                            <span class="tech-item">Splunk</span>
+                            <span class="tech-item">PowerShell</span>
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">Git</span>
+                            <span class="tech-item">YAML</span>
+                            <span class="tech-item">Azure Landing Zones</span>
+                            <span class="tech-item">Azure OpenAI</span>
+                            <span class="tech-item">Azure Monitor</span>
+                            <span class="tech-item">GitHub Advanced Security</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Section -->
+            <div class="content-section" id="services">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>Swarup Puvvada</h3>
+                        <p>AI-Enabled DevOps & Platform Engineer</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Responsibilities</h2>
+                    <p class="section-subtitle">Core areas I lead across Azure, DevOps, SRE, platform engineering, and AI-enabled operations</p>
+                </div>
+
+                <div class="tabs-container">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" onclick="switchTab(this, 'cloud')">Cloud</button>
+                        <button class="tab-btn" onclick="switchTab(this, 'devops')">DevOps</button>
+                        <button class="tab-btn" onclick="switchTab(this, 'iac')">Infrastructure as Code (IaC)</button>
+                        <button class="tab-btn" onclick="switchTab(this, 'aks')">Kubernetes (AKS)</button>
+                        <button class="tab-btn" onclick="switchTab(this, 'ai')">Artificial Intelligence</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="cloud">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/cloud-architects.png" alt="AI Development">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Cloud Architecture</h4>
+                                        <p>Design and implement secure, scalable Azure environments using IaaS, PaaS, and serverless patterns.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/networking-security.png" alt="Web Applications">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Networking & Security</h4>
+                                        <p>Configure VNETs, subnets, firewalls, private links, identity integration, and zero-trust cloud frameworks.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/monitoring.png" alt="Mobile Apps">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Monitoring & Observability</h4>
+                                        <p>Build complete observability using Azure Monitor, Log Analytics, Application Insights, and AI-driven anomaly detection.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/governence.png" alt="Mobile Apps">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Cloud Governance</h4>
+                                        <p>Implement Azure Policies, RBAC, compliance controls, and Landing Zone standards for enterprise environments.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/scalability.png" alt="Mobile Apps">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Scalability & Reliability</h4>
+                                        <p>Engineering autoscaling, redundancy, and fault-tolerant cloud architectures for mission-critical applications.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="devops">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/cicd.png" alt="UX/UI Design">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>CI/CD Engineering</h4>
+                                        <p>Build and manage multi-stage pipelines using Azure DevOps and GitHub Actions for automated, reliable delivery.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/automation.png" alt="Brand Identity">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Release & Deployment Automation</h4>
+                                        <p>Implement blue-green, canary, and zero-downtime deployment strategies for modern applications.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/git.svg" alt="Git">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Version Control & Collaboration</h4>
+                                        <p>Use Git workflows, branching strategies, and automated quality checks to streamline delivery pipelines.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/incident.png" alt="Motion Design">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Incident Response & Reliability</h4>
+                                        <p>Improve platform stability using automated alerts, SRE practices, and rapid root-cause analysis.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/automation.png" alt="Motion Design">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Automation Frameworks</h4>
+                                        <p>Develop PowerShell, Python, and YAML-based automation to reduce manual work and increase efficiency.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="iac">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/terraform.png" alt="Digital Strategy">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Terraform Engineering</h4>
+                                        <p>Build reusable modules, manage state, and standardize infrastructure provisioning across Azure environments.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/bicep.png" alt="Technology Audit">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Bicep & Native IaC</h4>
+                                        <p>Create modular, secure Azure deployments using Bicep with governance and best practices built-in.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/config.png" alt="Process Optimization">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Configuration Management</h4>
+                                        <p>Maintain consistent environments with automated patching, drift detection, and configuration baselines</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="aks">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/aks.png" alt="Digital Strategy">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Kubernetes (AKS) Operations</h4>
+                                        <p>Manage AKS clusters, scaling, upgrades, and workload optimization for cloud-native applications.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/containerization.png" alt="Technology Audit">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Containerization & Orchestration</h4>
+                                        <p>Create secure container pipelines, optimize images, and manage registries for efficient deployments.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/servicemesh.png" alt="Process Optimization">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Service Mesh</h4>
+                                        <p>Enable secure service-to-service communication, traffic routing, retries, and observability with Istio or OSM.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/helm.png" alt="Process Optimization">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Helm</h4>
+                                        <p>Package, version, and deploy Kubernetes applications using Helm charts for consistent, maintainable, and repeatable deployments.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/docker.png" alt="Process Optimization">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Docker</h4>
+                                        <p>Build, optimize, and manage Docker images and containers, enabling portable, efficient, and scalable application deployments.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="ai">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/aiautomation.png" alt="24/7 Support">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>AI-assisted Automation</h4>
+                                        <p>Leverage Azure OpenAI to generate scripts, validate pipelines, and automate engineering workflows.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/aiops.png" alt="Training">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>AIOps & Intelligent Observability</h4>
+                                        <p>Use Dynatrace Davis AI, Splunk ML, and Azure Insights for anomaly detection, failure prediction, and noise reduction.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/aiincident.png" alt="Managed Services">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>AI-powered Incident Management</h4>
+                                        <p>Automate RCA summaries, impact analysis, and remediation suggestions using LLM-driven insights.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/chatops.png" alt="Managed Services">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>ChatOps & AI Integration</h4>
+                                        <p>Integrate AI assistants into DevOps pipelines for rapid troubleshooting and enhanced team productivity.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/tech/foundry.png" alt="Managed Services">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Foundry</h4>
+                                        <p>Utilize Foundry for unified data integration, operational intelligence, and AI-driven decision support to enhance cloud reliability and platform efficiency..</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Section -->
+            <div class="content-section" id="gallery">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>Swarup Puvvada</h3>
+                        <p>AI-Enabled DevOps & Platform Engineer</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Technologies I Work With</h2>
+                    <p class="section-subtitle">A curated collection of tools that shape my cloud, DevOps, and AI engineering work.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- CLOUD -->
+                    <div class="gallery-item" data-category="cloud">
+                      <img src="images/tech/azure.png" alt="Microsoft Azure">
+                      <div class="gallery-overlay">
+                        <h4>Microsoft Azure</h4>
+                        <p>Cloud</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="cloud">
+                      <img src="images/tech/azure-app-services.png" alt="Azure App Services">
+                      <div class="gallery-overlay">
+                        <h4>Azure App Services</h4>
+                        <p>Cloud</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="cloud">
+                      <img src="images/tech/azure-functions.png" alt="Azure Functions">
+                      <div class="gallery-overlay">
+                        <h4>Azure Functions</h4>
+                        <p>Cloud</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="cloud">
+                      <img src="images/tech/azure-api-management.png" alt="Azure API Management">
+                      <div class="gallery-overlay">
+                        <h4>Azure API Management</h4>
+                        <p>Cloud</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="cloud">
+                      <img src="images/tech/azure-sql-cosmos.png" alt="Azure SQL / Cosmos DB">
+                      <div class="gallery-overlay">
+                        <h4>Azure SQL / Cosmos DB</h4>
+                        <p>Cloud</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="cloud">
+                      <img src="images/tech/azure-networking.png" alt="Azure Networking">
+                      <div class="gallery-overlay">
+                        <h4>Azure Networking</h4>
+                        <p>Cloud</p>
+                      </div>
+                    </div>
+
+                                        <div class="gallery-item" data-category="cloud">
+                                            <img src="images/tech/aws.svg" alt="Amazon Web Services (AWS)">
+                                            <div class="gallery-overlay">
+                                                <h4>Amazon Web Services (AWS)</h4>
+                                                <p>Cloud</p>
+                                            </div>
+                                        </div>
+                  
+                    <!-- DEVOPS -->
+                    <div class="gallery-item" data-category="devops">
+                      <img src="images/tech/azure-devops.png" alt="Azure DevOps">
+                      <div class="gallery-overlay">
+                        <h4>Azure DevOps</h4>
+                        <p>DevOps</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="devops">
+                      <img src="images/tech/github-actions.png" alt="GitHub Actions">
+                      <div class="gallery-overlay">
+                        <h4>GitHub Actions</h4>
+                        <p>DevOps</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="devops">
+                                            <img src="images/tech/git.svg" alt="Git">
+                      <div class="gallery-overlay">
+                        <h4>Git</h4>
+                        <p>DevOps</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="devops">
+                      <img src="images/tech/cicd.png" alt="CI/CD Pipelines">
+                      <div class="gallery-overlay">
+                        <h4>CI/CD Pipelines</h4>
+                        <p>DevOps</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="devops">
+                      <img src="images/tech/powershell.png" alt="PowerShell Automation">
+                      <div class="gallery-overlay">
+                        <h4>PowerShell Automation</h4>
+                        <p>DevOps</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="devops">
+                      <img src="images/tech/yaml.png" alt="YAML Pipelines">
+                      <div class="gallery-overlay">
+                        <h4>YAML Pipelines</h4>
+                        <p>DevOps</p>
+                      </div>
+                    </div>
+
+                                        <div class="gallery-item" data-category="devops">
+                                            <img src="images/tech/python.svg" alt="Python Automation">
+                                            <div class="gallery-overlay">
+                                                <h4>Python</h4>
+                                                <p>DevOps</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-item" data-category="devops">
+                                            <img src="images/tech/linux.svg" alt="Linux Operations">
+                                            <div class="gallery-overlay">
+                                                <h4>Linux</h4>
+                                                <p>DevOps</p>
+                                            </div>
+                                        </div>
+                  
+                    <!-- IaC -->
+                    <div class="gallery-item" data-category="iac">
+                      <img src="images/tech/terraform.png" alt="Terraform">
+                      <div class="gallery-overlay">
+                        <h4>Terraform</h4>
+                        <p>IaC</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="iac">
+                      <img src="images/tech/bicep.png" alt="Bicep">
+                      <div class="gallery-overlay">
+                        <h4>Bicep</h4>
+                        <p>IaC</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="iac">
+                        <img src="images/tech/azure-landing-zones.png" alt="Azure Landing Zones">
+                        <div class="gallery-overlay">
+                          <h4>Azure Landing Zones</h4>
+                          <p>IaC</p>
+                        </div>
+                  
+                    <div class="gallery-item" data-category="iac">
+                      <img src="images/tech/arm-templates.png" alt="ARM Templates">
+                      <div class="gallery-overlay">
+                        <h4>ARM Templates</h4>
+                        <p>IaC</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="iac">
+                      <img src="images/tech/azure-policy.png" alt="Azure Policy">
+                      <div class="gallery-overlay">
+                        <h4>Azure Policy</h4>
+                        <p>IaC</p>
+                      </div>
+                    </div>
+                  
+                    <!-- Kubernetes & Microservices -->
+                    <div class="gallery-item" data-category="kubernetes">
+                      <img src="images/tech/aks.png" alt="AKS">
+                      <div class="gallery-overlay">
+                        <h4>AKS (Azure Kubernetes Service)</h4>
+                        <p>Kubernetes</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="kubernetes">
+                      <img src="images/tech/kubernetes.png" alt="Kubernetes">
+                      <div class="gallery-overlay">
+                        <h4>Kubernetes</h4>
+                        <p>Kubernetes</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="kubernetes">
+                      <img src="images/tech/helm.png" alt="Helm">
+                      <div class="gallery-overlay">
+                        <h4>Helm</h4>
+                        <p>Kubernetes</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="kubernetes">
+                      <img src="images/tech/docker.png" alt="Docker">
+                      <div class="gallery-overlay">
+                        <h4>Docker</h4>
+                        <p>Kubernetes</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="kubernetes">
+                      <img src="images/tech/servicemesh.png" alt="Service Mesh">
+                      <div class="gallery-overlay">
+                        <h4>Service Mesh</h4>
+                        <p>Kubernetes</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="kubernetes">
+                      <img src="images/tech/nginx-ingress.png" alt="NGINX Ingress / AGIC">
+                      <div class="gallery-overlay">
+                        <h4>NGINX Ingress / AGIC</h4>
+                        <p>Kubernetes</p>
+                      </div>
+                    </div>
+                  
+                    <!-- AI / AIOps / Observability -->
+                    <div class="gallery-item" data-category="ai">
+                      <img src="images/tech/azure-openai.png" alt="Azure OpenAI">
+                      <div class="gallery-overlay">
+                        <h4>Azure OpenAI</h4>
+                        <p>AI</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="ai">
+                      <img src="images/tech/dynatrace-davis.png" alt="Dynatrace Davis AI">
+                      <div class="gallery-overlay">
+                        <h4>Dynatrace Davis AI</h4>
+                        <p>AI</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="monitoring">
+                      <img src="images/tech/splunk.png" alt="Splunk">
+                      <div class="gallery-overlay">
+                        <h4>Splunk</h4>
+                        <p>Monitoring</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="monitoring">
+                      <img src="images/tech/azure-monitor.png" alt="Azure Monitor">
+                      <div class="gallery-overlay">
+                        <h4>Azure Monitor</h4>
+                        <p>Monitoring</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="monitoring">
+                      <img src="images/tech/app-insights.png" alt="Application Insights">
+                      <div class="gallery-overlay">
+                        <h4>Application Insights</h4>
+                        <p>Monitoring</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="monitoring">
+                      <img src="images/tech/log-analytics.png" alt="Log Analytics Workspace">
+                      <div class="gallery-overlay">
+                        <h4>Log Analytics</h4>
+                        <p>Monitoring</p>
+                      </div>
+                    </div>
+                  
+                    <div class="gallery-item" data-category="ai">
+                      <img src="images/tech/foundry.png" alt="Foundry">
+                      <div class="gallery-overlay">
+                        <h4>Foundry</h4>
+                        <p>AI</p>
+                      </div>
+                    </div>
+
+                                        <div class="gallery-item" data-category="ai">
+                                            <img src="images/tech/aiautomation.png" alt="Azure AI Services">
+                                            <div class="gallery-overlay">
+                                                <h4>Azure AI Services</h4>
+                                                <p>AI</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-item" data-category="ai">
+                                            <img src="images/tech/aiops.png" alt="AIOps">
+                                            <div class="gallery-overlay">
+                                                <h4>AIOps</h4>
+                                                <p>AI</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-item" data-category="ai">
+                                            <img src="images/tech/aiincident.png" alt="MLOps Concepts">
+                                            <div class="gallery-overlay">
+                                                <h4>MLOps Concepts</h4>
+                                                <p>AI</p>
+                                            </div>
+                                        </div>
+                  </div>
+                  
+                
+                </div>
+            </div>
+
+            <!-- Testimonials Section -->
+            <div class="content-section" id="testimonials">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>Swarup Puvvada</h3>
+                        <p>AI-Enabled DevOps & Platform Engineer</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Work Experience</h2>
+                    <p class="section-subtitle">A journey of architecting reliable, scalable, and intelligent cloud platforms</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">I lead DevOps and SRE initiatives for large-scale Azure SaaS platforms, including Azure Landing Zones, AKS microservices, Terraform and Bicep IaC, CI/CD modernization with Azure DevOps and GitHub Actions, and enterprise observability with Prometheus, Grafana, Splunk, and Dynatrace.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/ais.jpg" alt="Client 1">
+                            </div>
+                            <div class="author-info">
+                                <h5>Applied Information Sciences - Hyderabad</h5>
+                                <p>DevOps Lead | Jan 2017 - Present | Client: GEICO (USA)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Supported cloud and hybrid environments with focus on Azure adoption, incident response, proactive monitoring, IIS-hosted applications, and operational automation to improve reliability and SLA adherence.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/NTT.jpg" alt="Client 2">
+                            </div>
+                            <div class="author-info">
+                                <h5>NTT Data Global Delivery Services</h5>
+                                <p>Senior Server Administrator | Dec 2015 - Jan 2017</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Managed on-premises Windows Server environments, IIS-hosted applications, patching and upgrades, Active Directory administration, and 24x7 infrastructure support for stable production operations.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/pike.jpg" alt="Client 3">
+                            </div>
+                            <div class="author-info">
+                                <h5>Pike Solutions - Hyderabad</h5>
+                                <p>System Administrator | May 2011 - Dec 2015</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Academic foundation that enabled my journey into infrastructure engineering, cloud architecture, automation, and modern DevOps practices.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/edu.jpg" alt="Client 4">
+                            </div>
+                            <div class="author-info">
+                                <h5>Education</h5>
+                                <p>Bachelor of Science (B.Sc), B.V.R.I.C.E - Bhimavaram</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div class="content-section" id="about">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>Swarup Puvvada</h3>
+                        <p>The AI Enabled Devops Engineer</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Engineering Secure, Scalable Azure Platforms</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+
+                        <p>
+                            I am SAI Swarup Puvvada, an AI-Enabled DevOps and Site Reliability Engineer
+                            with 15 years of experience building secure, scalable, and highly available
+                            cloud platforms on Microsoft Azure.
+                        </p>
+                        <p>
+                            My core strengths include Azure Landing Zones, multi-region architecture,
+                            Kubernetes (AKS), Terraform, Bicep, CI/CD automation with Azure DevOps and
+                            GitHub Actions, and enterprise observability with Prometheus, Grafana, Splunk,
+                            Dynatrace, and Azure Application Insights.
+                        </p>
+                        <p>
+                            I follow an <strong>automation-first</strong>, <strong>SRE-driven</strong>, and <strong>AI-assisted</strong>
+                            approach to improve reliability, reduce MTTR, and continuously optimize
+                            engineering outcomes for enterprise platforms.
+                        </p>
+                        <p>
+                            Certifications include AI-102, AI-900, GH-300, GH-200, and GH-900, with active
+                            focus on platform engineering, DevSecOps, and cloud modernization.
+                        </p>
+                    </div>
+                    
+                    <div class="about-image">
+                        <span class="orbit orbit-one" aria-hidden="true"></span>
+                        <span class="orbit orbit-two" aria-hidden="true"></span>
+                        <img src="images/about-me.png" alt="Swarup Puvvada portrait">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="content-section" id="contact">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>Swarup Puvvada</h3>
+                        <p>AI-Enabled DevOps & Platform Engineer</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p class="section-subtitle">Let’s build intelligent cloud experiences together.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message"></textarea>
+                        </div>
+                        <button class="submit-btn">Send Message</button>
+                    </div>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>Hyderabad, Telangana, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>swarup.puvvada@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p>+91 99630-11234</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="home-about" id="mainAbout">
+            <p class="home-about-label">About Me</p>
+            <p class="home-about-text">A technical creator and AI-enabled DevOps engineer, passionate cinema lover, movie maker, book author, web app designer, and entrepreneur focused on building meaningful digital products and experiences.</p>
+        </section>
+
+        <div class="social-strip" id="mainSocial" aria-label="Social media links">
+            <a class="social-link youtube" href="https://www.youtube.com/@swaruppuvvada" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a class="social-link instagram" href="https://www.instagram.com/swarup_puvvada/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a class="social-link facebook" href="https://www.facebook.com/swarup.puvvada.5" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a class="social-link linkedin" href="https://www.linkedin.com/in/swarupsai/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a class="social-link twitter" href="https://x.com/swarupPuvvada" target="_blank" rel="noopener noreferrer" aria-label="Twitter X">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a class="social-link github" href="https://github.com/swarup1518/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer" id="mainFooter">
+        </footer>
+    </div>
+<script src="javascript.js"></script>
 </body>
 </html>
