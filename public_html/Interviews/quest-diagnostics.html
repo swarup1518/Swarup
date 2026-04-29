@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quest Diagnostics — Senior DevOps Engineer Interview Prep</title>
+  <link rel="stylesheet" href="assets/styles/common.css" />
+</head>
+<body class="page-quest" data-min-questions="30">
+
+<!-- NAV -->
+<nav>
+  <a href="interview.html" class="back-link">← Back</a>
+  <span class="nav-brand">Quest Diagnostics — Senior DevOps Engineer</span>
+  <div class="nav-chips">
+    <a href="#company"    class="nav-chip">🏢 Company</a>
+    <a href="#cloud"      class="nav-chip">☁️ Cloud</a>
+    <a href="#iac"        class="nav-chip">🏗 IaC</a>
+    <a href="#containers" class="nav-chip">🐳 Containers</a>
+    <a href="#ai"         class="nav-chip">🤖 AI</a>
+    <a href="#cicd"       class="nav-chip">⚙️ CI/CD</a>
+    <a href="#scripting"  class="nav-chip">🐍 Scripting</a>
+    <a href="#devsecops"  class="nav-chip">🔒 DevSecOps</a>
+    <a href="#hr"         class="nav-chip">🙋 HR</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">🧪 Interview Prep &mdash; Quest Diagnostics</div>
+  <h1>Senior DevOps Engineer<br/>@ Quest Diagnostics</h1>
+  <p class="hero-sub">
+    Deep-dive prep page covering Quest Diagnostics company profile, the full JD breakdown,
+    and categorised mock interview questions across Azure Cloud, IaC, Containers/AKS,
+    Agentic AI, CI/CD, Python scripting, DevSecOps, and HR/Behavioural rounds.
+  </p>
+  <div class="hero-meta">
+    <div class="meta-chip">🏢 Company <span>Quest Diagnostics</span></div>
+    <div class="meta-chip">📍 Location <span>USA (HQ: Secaucus, NJ)</span></div>
+    <div class="meta-chip">🎯 Role <span>Senior DevOps Engineer</span></div>
+    <div class="meta-chip">☁️ Platform <span>Microsoft Azure</span></div>
+    <div class="meta-chip">🤖 AI Focus <span>Agentic AI / GitHub Copilot</span></div>
+    <div class="meta-chip">🔧 IaC <span>Terraform</span></div>
+  </div>
+</div>
+
+<!-- ── COMPANY OVERVIEW ── -->
+<section class="section" id="company-overview">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#60a5fa,#2563eb)">🏢</div>
+    Company Overview — Quest Diagnostics
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card">
+      <h3>Who They Are</h3>
+      <p>Quest Diagnostics is the world's leading provider of diagnostic information services, performing over <strong>200 million</strong> lab tests per year for patients, physicians, hospitals, and health plans across the US.</p>
+    </div>
+    <div class="info-card">
+      <h3>Scale & Reach</h3>
+      <ul>
+        <li>2,000+ patient service centre locations</li>
+        <li>3,500+ lab tests available</li>
+        <li>Serves ~half of US physicians &amp; hospitals</li>
+        <li>Publicly traded — NYSE: DGX</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Core Services</h3>
+      <ul>
+        <li>Clinical laboratory testing (blood, urine, etc.)</li>
+        <li>Genetic &amp; genomic testing</li>
+        <li>Drugs-of-abuse / employer testing</li>
+        <li>Consumer-initiated testing (QuestHealth)</li>
+        <li>Data analytics &amp; population health insights</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Technology & Innovation</h3>
+      <ul>
+        <li>Digital transformation via Azure cloud</li>
+        <li>AI/ML-driven diagnostic workflows</li>
+        <li>HIPAA-compliant data platforms</li>
+        <li>Mobile &amp; API-first patient experience</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Culture & Values</h3>
+      <ul>
+        <li>Mission: "Empowering better health"</li>
+        <li>Diversity, equity &amp; inclusion focus</li>
+        <li>Community health programs</li>
+        <li>Continuous learning environment</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Why DevOps Matters Here</h3>
+      <p>Quest processes millions of sensitive health records daily. Secure, scalable, self-healing infrastructure is critical to ensure 24/7 lab result delivery, compliance, and rapid feature releases.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── JD BREAKDOWN ── -->
+<section class="section" id="jd">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#fb923c,#ea580c)">📋</div>
+    Job Description Breakdown
+  </div>
+
+  <div class="cards-grid">
+    <div class="info-card">
+      <h3>Core Mission</h3>
+      <p>Own &amp; evolve Azure-based infrastructure, architect CI/CD ecosystems, and integrate Agentic AI to build <em>self-healing</em> infrastructure and autonomous deployment pipelines.</p>
+    </div>
+    <div class="info-card">
+      <h3>Azure Infrastructure</h3>
+      <ul>
+        <li>Azure Well-Architected Framework</li>
+        <li>App Services, Functions, Key Vault, Networking</li>
+        <li>High performance &amp; scalability design</li>
+        <li>Platform governance &amp; security</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>IaC & Automation</h3>
+      <ul>
+        <li>Terraform — modular, reusable, version-controlled</li>
+        <li>GitHub Actions — reusable workflows &amp; composite actions</li>
+        <li>AKS — cluster contexts, namespaces, ACR deployments</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Agentic AI</h3>
+      <ul>
+        <li>Custom AI agents with GitHub Copilot Agent Mode</li>
+        <li>Google ADK integration</li>
+        <li>Automated bug fixes &amp; documentation agents</li>
+        <li>Predictive pipelines &amp; large-scale refactoring</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>DevSecOps</h3>
+      <ul>
+        <li>SAST in every pipeline</li>
+        <li>Secrets management</li>
+        <li>Compliance guardrails</li>
+        <li>Mentor junior engineers</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Soft Skills Required</h3>
+      <ul>
+        <li>Strategic API-first thinking</li>
+        <li>Cross-team communication (dev, product, business)</li>
+        <li>Adaptability to evolving Azure &amp; AI trends</li>
+        <li>KPI definition for AI adoption</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tag-row">
+    <span class="tag" style="color:#00b4d8;border-color:rgba(0,180,216,0.4)">Azure</span>
+    <span class="tag" style="color:#a78bfa;border-color:rgba(167,139,250,0.4)">Terraform</span>
+    <span class="tag" style="color:#06d6a0;border-color:rgba(6,214,160,0.4)">AKS / Kubernetes</span>
+    <span class="tag" style="color:#06d6a0;border-color:rgba(6,214,160,0.4)">Docker</span>
+    <span class="tag" style="color:#f472b6;border-color:rgba(244,114,182,0.4)">GitHub Copilot</span>
+    <span class="tag" style="color:#f472b6;border-color:rgba(244,114,182,0.4)">Google ADK</span>
+    <span class="tag" style="color:#fb923c;border-color:rgba(251,146,60,0.4)">GitHub Actions</span>
+    <span class="tag" style="color:#ffd166;border-color:rgba(255,209,102,0.4)">Python</span>
+    <span class="tag" style="color:#ff6b6b;border-color:rgba(255,107,107,0.4)">DevSecOps / SAST</span>
+    <span class="tag" style="color:#60a5fa;border-color:rgba(96,165,250,0.4)">Azure Container Registry</span>
+    <span class="tag" style="color:#60a5fa;border-color:rgba(96,165,250,0.4)">Key Vault</span>
+  </div>
+</section>
+
+<!-- ── QUESTIONS ── -->
+
+<!-- COMPANY QUESTIONS -->
+<section class="section company" id="company">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#60a5fa,#2563eb)">🏢</div>
+    Company &amp; Role Fit Questions
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#60a5fa">Quest Diagnostics — Know Your Employer</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">What does Quest Diagnostics do and why does the company need enterprise DevOps at scale?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Quest Diagnostics (NYSE: DGX)</strong> is the largest clinical laboratory network in the USA. They process:<ul><li><strong>200+ million tests annually</strong> from <strong>2,200+ patient service centers</strong></li><li>Serve patients, physicians, employers, and health plans across all 50 states</li><li>Revenue: ~$9.8B (FY2023); market cap: ~$24B</li></ul>DevOps is mission-critical:<ul><li>Patient result delays cascade to treatment delays — downtime is not acceptable</li><li>Distributed network requires reliable, automated provisioning across datacenters</li><li>Compliance: HIPAA, CAP, CLIA, state lab licenses demand auditable pipelines</li><li>Peak loads during flu/COVID seasons: infrastructure must auto-scale elastically</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">What are Quest Diagnostics' main business segments and service lines?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Quest operates three major segments:<ul><li><strong>Clinical Laboratory Services (87% of revenue):</strong> routine lab tests (chemistry, hematology, immunology), drug screening, genetic testing</li><li><strong>Employer Solutions (9% of revenue):</strong> occupational health, workplace drug testing, wellness programs for 400,000+ employers</li><li><strong>Consumer-Initiated Testing (4% of revenue):</strong> at-home test kits, ancestry DNA (via LexisNexis partnership), direct-to-consumer consumer genomics</li></ul>Each segment generates massive data pipelines requiring different infrastructure patterns.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">What are Quest's major client categories and how does that shape infrastructure needs?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Quest serves four primary client groups:<ul><li><strong>Patients &amp; Consumers:</strong> walk-in to 2,200+ centers; use mobile app and online portal for results</li><li><strong>Healthcare Systems &amp; Physicians:</strong> large hospital networks (Mayo, Cleveland Clinic, HCA) submit orders; receive results via EHR integration</li><li><strong>Employers &amp; Health Plans:</strong> request bulk testing for employees/members; need real-time reporting dashboards</li><li><strong>Government/Public Health:</strong> execute surveillance testing (CDC contracts, state health departments during epidemics)</li></ul>This requires multi-tenant, real-time data pipelines with distinct SLAs per client tier.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">What is Quest's competitive position in the clinical laboratory market?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Market dominance (USA):</strong><ul><li>Quest: ~38% market share, largest clinical lab network</li><li>LabCorp (LC): ~36% share, competing nationally</li><li>Regional labs: CAP, HealthLabs, local hospital networks split remaining ~26%</li></ul><strong>Competitive advantages:</strong><ul><li>Unmatched scale: 2,200+ centers = closest to patients geographically</li><li>Data moat: 60+ years of lab data enables AI/predictive insights</li><li>Technology: invest heavily in Azure cloud, consumer genomics, digital health platforms</li><li>M&amp;A activity: acquired NMS Labs (toxicology), CareCentrix (home health monitoring), Maven (AI diagnostics)</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">5</span><span class="q-text">What technologies is Quest Diagnostics investing in to modernise?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Recent strategic investments (2022–2025):</strong><ul><li><strong>Azure Cloud Transformation:</strong> migrating legacy on-premises systems to Azure for scalability and compliance automation</li><li><strong>AI &amp; Diagnostics:</strong> acquired Maven Analytics (AI-powered lab insights); developing predictive health models</li><li><strong>Genomics Expansion:</strong> genetic testing kits, ancestry analysis (via partnerships), rare disease identification</li><li><strong>Digital Patient Engagement:</strong> mobile app, telehealth integration, home-based testing</li><li><strong>Data &amp; Analytics:</strong> 200M+ annual tests = massive dataset for ML; building internal data science team</li><li><strong>Cybersecurity:</strong> HIPAA audit controls, zero-trust networking, threat intelligence</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">6</span><span class="q-text">What are the key regulatory and compliance requirements for Quest's infrastructure?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Primary compliance frameworks:</strong><ul><li><strong>HIPAA:</strong> PHI encryption, access logging, breach notification, business associate agreements (BAAs)</li><li><strong>CLIA (Clinical Laboratory Improvement Amendments):</strong> federal standards for lab test quality; impacts result delivery SLAs and result validation</li><li><strong>CAP (College of American Pathologists):</strong> accreditation standard; requires documented quality control in pipelines</li><li><strong>State Laboratory Licenses:</strong> each state requires separate licensing; data residency rules vary</li><li><strong>SOC 2 Type II:</strong> security, availability, processing integrity audits</li><li><strong>FDA Regulations:</strong> if offering at-home genetic tests, FDA oversight required</li></ul><strong>DevOps impact:</strong> CI/CD pipelines must include audit trails; no PHI in logs; infrastructure-as-code must be auditable.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">7</span><span class="q-text">How does Quest Diagnostics handle the volume and velocity of lab data?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Scale at Quest:</strong><ul><li><strong>200M+ tests/year</strong> = ~548K tests/day average; peak during flu seasons can exceed 800K/day</li><li><strong>Result routing:</strong> results flow to patient portals, physician EHRs, employer dashboards, public health agencies in near-real-time</li><li><strong>Data types:</strong> lab results (structured), images (pathology slides, X-rays), genetic sequences (massive files), audit logs (HIPAA compliance)</li></ul><strong>Infrastructure patterns:</strong><ul><li>Event-driven architecture: test completed → trigger result validation → publish to multiple consumers</li><li>Real-time data lakes: Azure Data Lake or Databricks for analytics and reporting</li><li>Message queues: Azure Service Bus for decoupling lab systems from result processors</li><li>Caching: Redis for frequently accessed patient results and physician dashboards</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">8</span><span class="q-text">What geographic footprint does Quest maintain and how does that affect DevOps strategy?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Physical infrastructure:</strong><ul><li><strong>2,200+ patient service centers</strong> across all 50 states plus US territories</li><li><strong>40+ reference laboratories</strong> for specialized testing (toxicology, genetics, immunology)</li><li><strong>Headquarters:</strong> Secaucus, NJ (operations, IT, leadership)</li><li><strong>Data centers:</strong> multiple Azure regions for HA/DR; some on-premises systems in transition</li></ul><strong>DevOps implications:</strong><ul><li>Hybrid cloud: legacy on-prem systems coexist with Azure during migration</li><li>Network: 2,200+ centers must connect securely to central systems; VPN/ExpressRoute required</li><li>Compliance: some states have data residency rules (e.g., certain patient data must stay in-state)</li><li>Infrastructure-as-code: Terraform/Bicep must handle regional variations and disaster recovery scenarios</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">9</span><span class="q-text">What is Quest's recent financial performance and growth outlook?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Recent financials (FY2023):</strong><ul><li><strong>Revenue:</strong> $9.8B (+5% YoY)</li><li><strong>Operating income:</strong> $1.6B (~16% margin)</li><li><strong>Free cash flow:</strong> $1.2B; used for dividends, buybacks, debt reduction</li><li><strong>Stock:</strong> NYSE: DGX; stable dividend payer with ~2% yield</li></ul><strong>Growth drivers:</strong><ul><li>Volume growth: aging population, increased preventive testing</li><li>Genetic testing expansion: growing faster than traditional lab work</li><li>Employer solutions: consolidating workplace health services</li><li>Digital engagement: higher patient retention with mobile app</li><li>International expansion: exploring international lab outsourcing partnerships</li></ul><strong>Implication for hiring:</strong> Stable, investment-grade company with resources to modernise infrastructure; job security, good benefits, career growth opportunities.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">10</span><span class="q-text">What acquisitions has Quest made and what do they signal about the company's strategy?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Recent acquisitions (2015–2025):</strong><ul><li><strong>NMS Labs (2017):</strong> toxicology specialist; expanded drug testing capabilities</li><li><strong>Landmark Labs (2021):</strong> clinical laboratory in the Midwest; filled geographic gap</li><li><strong>CareCentrix (2022):</strong> remote patient monitoring; integrated with Quest's employer health business</li><li><strong>Maven Analytics (2023):</strong> AI/ML diagnostics startup; signals pivot to AI-driven insights</li></ul><strong>Strategic themes:</strong><ul><li>Geographic fill-in: consolidating regional labs into nationwide network</li><li>Vertical integration: adding complementary services (remote monitoring, occupational health)</li><li>Digital &amp; AI: acquiring tech talent and IP to modernise legacy systems</li><li>Shift to value-based care: outcomes-driven testing and insights rather than pure volume</li></ul><strong>For DevOps:</strong> Post-acquisition integrations require robust infrastructure patterns (multi-tenant isolation, data migration, compliance harmonisation).</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">11</span><span class="q-text">How does Quest define "patient experience" and what infrastructure does it require?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Patient experience priorities:</strong><ul><li><strong>Speed:</strong> same-day results for common tests; online access to results in &lt;24 hours</li><li><strong>Accessibility:</strong> mobile app, web portal, SMS notifications, call center</li><li><strong>Convenience:</strong> 2,200+ centers; minimal wait times; affordable pricing</li><li><strong>Privacy:</strong> transparent data handling; HIPAA compliance visible in UI (e.g., authentication, encryption messaging)</li><li><strong>Insights:</strong> contextual health info ("your result is normal/abnormal; here's what it means")</li></ul><strong>Infrastructure to support this:</strong><ul><li>CDN for mobile app and portal (sub-second load times)</li><li>Real-time result feeds: test completes → patient notified within 5 minutes</li><li>Identity &amp; access: multi-factor authentication, role-based result viewing</li><li>Multi-channel APIs: SMS gateway, push notifications, email, in-app messaging</li><li>Analytics: track patient engagement; optimize patient journey (e.g., funnel abandonment)</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">12</span><span class="q-text">What is Quest's culture and values, and how do they translate to technical work?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Quest's stated values:</strong><ul><li><strong>Patient-centric:</strong> every decision filters through patient impact</li><li><strong>Integrity:</strong> in healthcare, trust is everything; no shortcuts on data integrity or compliance</li><li><strong>Excellence:</strong> pursuit of quality and continuous improvement</li><li><strong>Innovation:</strong> investing in technology to drive better outcomes</li><li><strong>Collaboration:</strong> cross-functional teams (clinical, IT, operations)</li></ul><strong>Translation for DevOps engineer:</strong><ul><li>You're not just deploying code; you're enabling diagnostic accuracy and patient health</li><li>Compliance and security are not obstacles; they're guardrails that protect mission</li><li>Cross-team work is the norm: you'll partner with lab directors, physicians, regulatory, and operations teams</li><li>Innovation is expected: propose ideas for modernizing infrastructure; if well-researched, leadership listens</li><li>Stability matters: uptime and reliability have measurable business impact (patient diagnoses, revenue, regulatory standing)</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">13</span><span class="q-text">What is the typical career path for a Senior DevOps Engineer at Quest?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Career progression at Quest:</strong><ul><li><strong>Year 1-2 (Senior DevOps Engineer):</strong> own infrastructure domain (e.g., AKS platform, CI/CD, networking); mentor junior engineers</li><li><strong>Year 3-4 (Staff/Principal Engineer):</strong> drive strategic initiatives (e.g., cloud migration, AI platform, disaster recovery); cross-functional leadership</li><li><strong>Year 5+ (Engineering Manager/Director):</strong> manage team; set technical strategy; executive visibility</li></ul><strong>Skill progression expected:</strong><ul><li>Year 1-2: deep expertise in one domain (Azure, Terraform, Kubernetes)</li><li>Year 3-4: breadth across infrastructure, security, data; business acumen (ROI, risk)</li><li>Year 5+: technical vision, team leadership, organizational influence</li></ul><strong>Learning opportunities:</strong><ul><li>Exposure to healthcare compliance (HIPAA, CLIA) — transferable to any regulated industry</li><li>Large-scale distributed systems: 200M tests/year teaches you about resilience</li><li>Cross-team collaboration: you'll learn lab operations, clinical workflows, business strategy</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">14</span><span class="q-text">How does Quest Diagnostics approach disaster recovery and business continuity?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>DR requirements at Quest:</strong><ul><li><strong>Patient-facing systems:</strong> RTO &lt;4 hours, RPO &lt;1 hour (lab results cannot be lost)</li><li><strong>Reference labs:</strong> RTO &lt;1 hour; manual processes kick in if systems down (phone/fax orders)</li><li><strong>Employer dashboards:</strong> RTO &lt;8 hours (less mission-critical)</li></ul><strong>DR architecture:</strong><ul><li>Multi-region Azure deployment: primary US East, standby US West; automated failover</li><li>Database replication: SQL Always-On AG; Cosmos DB geo-redundancy; near-real-time sync</li><li>DNS failover: Azure Traffic Manager for automatic region failover</li><li>Backup strategy: 30-day retention, air-gapped backups, tested quarterly</li></ul><strong>DevOps responsibility:</strong><ul><li>Maintain IaC for DR environment (always ready to spin up)</li><li>Automate failover tests (quarterly); document results</li><li>Alert on replication lag; monitor RTO/RPO metrics</li></ul></div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">15</span><span class="q-text">What data security challenges does Quest face and how are they addressed?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Security threats in healthcare diagnostics:</strong><ul><li><strong>Ransomware:</strong> criminals target hospitals/labs for patient data; Quest has been targeted (history of healthcare sector breaches)</li><li><strong>Insider threats:</strong> employees with lab access; need to control who sees patient data</li><li><strong>Supply chain:</strong> third-party integrations (EHR vendors, lab equipment manufacturers) are attack vectors</li><li><strong>Compliance audits:</strong> HHS/OCR conduct surprise audits; large fines for HIPAA violations ($1M+)</li></ul><strong>Quest's security posture:</strong><ul><li><strong>Zero-trust networking:</strong> all systems must authenticate, even internal traffic</li><li><strong>Data classification:</strong> PII/PHI stored in HSM-backed Key Vault; encrypted at rest and in transit</li><li><strong>Endpoint security:</strong> MDE (Microsoft Defender for Endpoint) on all devices</li><li><strong>Threat intelligence:</strong> monitoring for lab-specific attack patterns (e.g., ransomware variants targeting PACS systems)</li><li><strong>Incident response:</strong> 24/7 SOC; IR playbooks for breaches</li></ul><strong>DevOps role:</strong> infrastructure must support zero-trust; logging is non-negotiable; no exceptions for convenience.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">16</span><span class="q-text">How is the Quest Diagnostics workforce structured and what team would a Senior DevOps Engineer join?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Overall workforce (40,000+ employees):</strong><ul><li><strong>Lab technicians (50%):</strong> perform testing, quality control</li><li><strong>Phlebotomists (15%):</strong> collect samples at patient service centers</li><li><strong>Administrative (20%):</strong> scheduling, billing, customer service</li><li><strong>IT &amp; Engineering (8%):</strong> infrastructure, software development, security</li><li><strong>Clinical/Leadership (7%):</strong> medical directors, operations management, executive</li></ul><strong>IT organization structure:</strong><ul><li><strong>Infrastructure &amp; Cloud:</strong> your reporting line; ~80 engineers (DevOps, platform engineers, SREs)</li><li><strong>Application Development:</strong> builds lab management system, patient portal, dashboards</li><li><strong>Security &amp; Compliance:</strong> audit controls, threat intelligence, HIPAA oversight</li><li><strong>Data &amp; Analytics:</strong> data warehousing, ML models, BI platforms</li></ul><strong>Typical team size:</strong> Infrastructure team of 12–15 engineers; organized by domain (cloud platforms, on-prem legacy, disaster recovery, security infrastructure).</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">17</span><span class="q-text">What are the pain points or challenges that would drive innovation at Quest?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Known pain points (from public sources and industry knowledge):</strong><ul><li><strong>Legacy system migration:</strong> 60-year-old company has inherited systems (COBOL, mainframes); costly to migrate but necessary for agility</li><li><strong>Multi-site orchestration:</strong> 2,200 centers with varying network quality; centralized cloud requires reliable WAN</li><li><strong>Real-time result delivery:</strong> 200M tests/year; some delays in result routing; opportunity to improve SLAs</li><li><strong>Compliance burden:</strong> manual audits are time-consuming; opportunity to automate compliance checks</li><li><strong>Data silos:</strong> clinical data, financial data, HR data scattered across systems; unified analytics would unlock insights</li><li><strong>Staffing:</strong> competition for DevOps/cloud talent; attracting engineers to healthcare-tech is easier with mission narrative</li></ul><strong>Your opportunity:</strong> propose solutions to these problems; if you come with research and feasibility, you'll get leadership attention.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">18</span><span class="q-text">What does "diagnostic accuracy" mean from a system design perspective at Quest?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Accuracy in healthcare diagnostics:</strong><ul><li><strong>Analytical accuracy:</strong> lab equipment calibration, reagent quality (not DevOps responsibility, but you need to understand it)</li><li><strong>Result integrity:</strong> data cannot be corrupted, lost, or modified in transit; DevOps responsibility</li><li><strong>Chain of custody:</strong> test tube from patient → lab → result → patient; every step must be auditable; logging is critical</li><li><strong>Regulatory accuracy:</strong> reported results must match test performed; no discrepancies; no PHI leakage</li></ul><strong>From infrastructure perspective:</strong><ul><li><strong>Immutable result records:</strong> results stored in append-only logs; no updates (only corrections with audit trail)</li><li><strong>Cryptographic validation:</strong> results signed with private key; physician verifies signature</li><li><strong>Redundancy:</strong> no single point of failure for result database; multi-region replication</li><li><strong>Versioning:</strong> if lab protocol changes, old results archived; new protocol uses new schema (backward compatibility)</li></ul><strong>Why this matters:</strong> A misconfigured database replication could cause data loss → patient misdiagnosis → lawsuit. This is why DevOps is mission-critical.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">19</span><span class="q-text">What regulatory agencies oversee Quest Diagnostics and what do they audit?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Primary regulators:</strong><ul><li><strong>CMS (Centers for Medicare &amp; Medicaid Services):</strong> enforces CLIA standards; conducts surprise inspections; fines for non-compliance</li><li><strong>HHS Office for Civil Rights (OCR):</strong> HIPAA enforcement; investigates patient complaints; fines ($100K–$1M+ per violation)</li><li><strong>State Health Departments:</strong> state-specific lab licensing; data residency rules</li><li><strong>FDA:</strong> if developing lab-developed tests (LDTs) or genetic tests; regulatory oversight</li><li><strong>SEC:</strong> financial reporting; since Quest is public, transparency requirements</li></ul><strong>Typical audit scope:</strong><ul><li>Infrastructure logs: who accessed what data and when (HIPAA audit trail)</li><li>Change management: documentation of infrastructure changes; approval workflows</li><li>Backup/recovery: test that backups are restorable</li><li>Security assessments: penetration testing, vulnerability scanning results</li></ul><strong>Your role:</strong> maintain audit-ready infrastructure; documentation is as important as the code.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">20</span><span class="q-text">How is healthcare diagnostics changing and what is Quest investing in for the future?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Healthcare industry trends shaping Quest's strategy:</strong><ul><li><strong>Precision Medicine:</strong> genetics-driven diagnosis; moving from one-size-fits-all to personalized medicine</li><li><strong>Home-based Testing:</strong> at-home tests reduce patient friction; Quest expanding consumer-direct business</li><li><strong>AI in Diagnostics:</strong> ML models to interpret results, predict disease risk, recommend follow-up tests</li><li><strong>Value-based Care:</strong> shift from pay-per-test to pay-for-outcomes; requires integrated data and insights</li><li><strong>Telehealth Integration:</strong> virtual doctor visits → labs tests → results, all online</li><li><strong>Real-time Health Monitoring:</strong> wearables + at-home devices generating continuous data; not just episodic lab tests</li></ul><strong>Quest's response (public statements + job postings):</strong><ul><li>Hiring ML engineers and data scientists; expanding analytics platforms</li><li>Azure cloud migration to enable rapid scaling and AI workloads</li><li>Acquisitions: Maven (AI), CareCentrix (home monitoring) signal strategic direction</li><li>Partnerships: integrations with electronic health records (Epic, Cerner) and wearable platforms</li></ul><strong>Implication for you:</strong> Opportunities to work on AI pipelines, real-time data ingestion, and platform modernization.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">21</span><span class="q-text">What is the relationship between Quest Diagnostics and the broader healthcare ecosystem?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Quest's ecosystem partnerships:</strong><ul><li><strong>Healthcare Systems:</strong> Mayo Clinic, Cleveland Clinic, HCA, Kaiser Permanente — they order tests from Quest</li><li><strong>Physician Networks:</strong> primary care doctors refer lab orders through Quest's network</li><li><strong>Employers:</strong> 400,000+ employers use Quest for employee health screening and drug testing</li><li><strong>Health Plans:</strong> insurance companies cover Quest tests; data fed back for claims processing</li><li><strong>Pharmacies:</strong> CVS, Walgreens offer at-home test collection services; results routed through Quest</li><li><strong>Technology Partners:</strong> Epic, Cerner (EHR integrations); Microsoft Azure (cloud infrastructure); Palantir (data integration)</li></ul><strong>Data flows:</strong> results move between all these entities; Quest's infrastructure must handle many integrations, API contracts, and data security requirements across partners.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">22</span><span class="q-text">What geographic or demographic trends affect Quest's business?</span><svg class="chevron" viewBox="0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Key demographics:</strong><ul><li><strong>Aging population:</strong> baby boomers aging into higher healthcare utilization; more lab tests</li><li><strong>Chronic disease prevalence:</strong> diabetes, hypertension, obesity — all require frequent lab monitoring</li><li><strong>Healthcare spending:</strong> US healthcare spend rising; insurance covering more preventive testing</li></ul><strong>Geographic opportunities:</strong><ul><li><strong>Urban expansion:</strong> Quest adding centers in high-population metros (Texas, California, Florida growing)</li><li><strong>Rural underserved:</strong> telemedicine + at-home tests reduce need for patient to travel to center</li><li><strong>International:</strong> Quest exploring partnerships for lab outsourcing (e.g., reference lab work done in India, results shipped back)</li></ul><strong>Infrastructure implications:</strong> network must scale to support new locations; multi-region architecture; potential cloud infrastructure in international regions for compliance.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">23</span><span class="q-text">What salary and benefits can a Senior DevOps Engineer expect at Quest?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Compensation (based on public data and Glassdoor):</strong><ul><li><strong>Base salary:</strong> $160K–$200K (varies by location and experience)</li><li><strong>Bonus:</strong> 15–25% of base (performance-based, company-wide threshold)</li><li><strong>Stock options:</strong> Quest is public (NYSE: DGX); restricted stock units (RSUs) typical for senior roles</li><li><strong>Total comp:</strong> $200K–$280K range for Senior level</li></ul><strong>Benefits:</strong><ul><li>Health insurance: medical, dental, vision; self + family coverage</li><li>Retirement: 401(k) with company match (4–6%)</li><li>Paid time off: 20 days PTO + 10 holidays</li><li>Professional development: tuition reimbursement, conference attendance, certification budget</li><li>Flexible work: hybrid work (3 days in office for Secaucus HQ); some remote-friendly teams</li></ul><strong>Non-monetary perks:</strong> healthcare discount (Quest employee clinic access); employee wellness programs; on-site fitness center (headquarters).</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">24</span><span class="q-text">What do current/former Quest employees say about working there?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Glassdoor sentiment (recent reviews):</strong><ul><li><strong>Pros:</strong> stable job, good benefits, healthcare mission meaningful, large company resources, some teams have cutting-edge tech (cloud, AI)</li><li><strong>Cons:</strong> legacy systems slow innovation in some areas, bureaucracy for large org, work-life balance varies by team, some contractors undercut wages</li><li><strong>Overall rating:</strong> 3.5–4/5 stars (relatively positive for large healthcare corp)</li></ul><strong>LinkedIn insights:</strong><ul><li>Engineering teams are growing (AWS/Azure hiring visible in job postings)</li><li>Attrition rate for tech roles ~12–15%/year (industry avg ~15–20%)</li><li>Promotion velocity: 18–24 months for senior engineer → staff/principal (reasonable)</li></ul><strong>What this tells you:</strong> Quest is a stable, respectable employer in healthcare tech; not a startup (less chaos, more structure); interesting technical challenges (scale, compliance, healthcare data); good place to learn healthcare domain expertise.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">25</span><span class="q-text">What is the difference between Quest Diagnostics and LabCorp from a business perspective?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Competitive comparison:</strong><ul><li><strong>Quest:</strong> 38% market share; 2,200+ centers; focus on consumer-direct and digital (at-home tests); aggressive on AI/genomics</li><li><strong>LabCorp:</strong> 36% share; 2,100+ centers; historically more B2B focused (hospital systems); acquiring oncology labs for vertical integration</li></ul><strong>Strategic differences:</strong><ul><li><strong>Quest:</strong> betting on consumer empowerment (direct-to-consumer tests, mobile-first, digital results)</li><li><strong>LabCorp:</strong> betting on consolidation (acquiring regional labs, oncology specialists) and hospital partnerships</li><li><strong>Technology:</strong> Quest more aggressive on cloud (Azure); LabCorp slower on cloud migration</li></ul><strong>For job interviews:</strong> Quest is forward-looking on tech; opportunities for innovation. LabCorp is more traditional/stable.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">26</span><span class="q-text">Why would a Senior DevOps Engineer want to work at Quest vs a healthcare tech startup?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Quest (large healthcare corp) vs startup:</strong><ul><li><strong>Scale:</strong> 200M tests/year at Quest; few startups reach this scale of challenge</li><li><strong>Real patient impact:</strong> your code affects millions; not just "MVP" stage</li><li><strong>Stability:</strong> public company, dividend-paying; less risk than startup (Series B is always uncertain)</li><li><strong>Resources:</strong> budget for tools, training, team; startups often bootstrap</li><li><strong>Regulatory depth:</strong> HIPAA, CLIA, CAP — learn healthcare compliance deeply (portable to any regulated industry)</li><li><strong>Career trajectory:</strong> clear path: Senior → Staff → Director; startups often plateau at 50 engineers</li></ul><strong>Startup advantages (for context):</strong> faster iteration, more autonomy, equity upside, smaller org politics</li></ul><strong>Best fit for you:</strong> if you value impact, stability, and complex systems → Quest. If you prefer chaos and equity roulette → startup.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">27</span><span class="q-text">What recent news or announcements has Quest made that show strategic direction?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Recent Quest announcements (2023–2025):</strong><ul><li><strong>Azure partnership expansion:</strong> Quest deepening cloud infrastructure investments; hiring cloud engineers</li><li><strong>Maven Analytics acquisition:</strong> AI-driven lab insights; Quest building internal ML capability</li><li><strong>Genetic testing rollout:</strong> expanding at-home DNA kits; competition with ancestry companies (23andMe, Ancestry.com)</li><li><strong>Employer health platform:</strong> integrating occupational health, wellness, and diagnostics; single dashboard for HR departments</li><li><strong>International expansion:</strong> establishing partnerships in Canada, UK, Australia for lab outsourcing</li><li><strong>Cybersecurity investments:</strong> public commitment to HIPAA compliance; ISO 27001 certification achieved</li></ul><strong>What this tells you:</strong> Quest is modernizing aggressively; cloud and AI are strategic priorities; hiring is active in DevOps/platform engineering roles.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">28</span><span class="q-text">What does a "Day 1" look like for a new Senior DevOps Engineer at Quest?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Typical onboarding (quest-diagnostics.com/careers):</strong><ul><li>Badge/IT setup (AD account, VPN, laptop)</li><li>Intro to team: meet manager, skip-level (manager's manager), peers</li><li>Infrastructure overview: architecture diagrams, Terraform repo, CI/CD pipeline walkthrough</li><li>HIPAA training (mandatory; ~1 hour)</li><li>Access provisioning: Azure subscriptions, Kubernetes clusters, GitHub org</li><li>First task: deploy a small change to a non-prod cluster (verify your permissions work)</li></ul><strong>First week:</strong> Read infrastructure docs; shadow on-call engineer; attend standup; identify a "quick win" (small bug or improvement)</li><li><strong>First month:</strong> own one infrastructure domain (e.g., CI/CD pipelines); deliver a small improvement project</li></ul><strong>Ramp-up time:</strong> 6–8 weeks to be productive; 3–6 months to understand business context deeply</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">29</span><span class="q-text">What questions should you ask an interviewer about the role at Quest?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Smart questions to ask (shows you've researched):</strong><ul><li>"I've read that Quest is migrating legacy systems to Azure. What's the current state of that migration and what are the biggest technical challenges?"</li><li>"How does the team balance maintaining legacy systems while innovating on cloud infrastructure?"</li><li>"What's the incident review process? How do post-mortems feed back into infrastructure improvements?"</li><li>"I see Maven Analytics was acquired for AI insights. How is that being integrated into the core lab IT infrastructure?"</li><li>"What does on-call look like? How many engineers on rotation and what's the alert volume?"</li><li>"What's the breakdown of Terraform vs Bicep vs manual resources? What's the modernization roadmap?"</li><li>"How does the team collaborate with the clinical/lab operations teams to understand infrastructure requirements?"</li></ul><strong>Why these questions matter:</strong> Shows you understand Quest's business, competitive landscape, and technical challenges; signals you'll be a thoughtful, curious hire.</div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">30</span><span class="q-text">How would you position yourself as a strong fit for Quest Diagnostics as a Senior DevOps Engineer?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Your positioning (in cover letter or opening remarks):</strong><ul><li>"I'm excited by the scale of Quest's challenge: 200M tests/year, mission-critical uptime, HIPAA compliance. Few companies require infrastructure engineers to balance innovation and reliability at this level."</li><li>"My background in [your strongest domain: Azure/IaC/Kubernetes] directly aligns with Quest's cloud modernization strategy. I've seen similar migrations at [previous company]; the patterns are applicable."</li><li>"Healthcare diagnostics is a meaningful domain. I understand that infrastructure isn't abstract; downtime affects patient diagnoses. I design with that accountability in mind."</li><li>"I'm drawn to companies that invest in their engineers' growth. Quest's hiring of ML talent and acquisition of Maven signals serious commitment to modernization. I want to be part of building that foundation."</li></ul><strong>What this communicates:</strong> You've researched Quest; you understand their business and technical context; you're aligned with their mission; you're a thoughtful hire, not just resume-matching.</div>
+    </details>
+  </div>
+</section>
+
+<!-- CLOUD -->
+<section class="section cloud" id="cloud">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#00b4d8,#0077b6)">☁️</div>
+    Azure Cloud Questions
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#00b4d8">Azure Infrastructure, Services &amp; Networking</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">Walk me through designing a secure, scalable Azure architecture for a high-traffic healthcare application.</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Architecture layers:
+        <ul>
+          <li><strong>Ingress</strong> — Azure Front Door (global load balancing + WAF) → Azure Application Gateway per region</li>
+          <li><strong>Compute</strong> — AKS cluster with node pools across availability zones; Azure App Service for simpler APIs</li>
+          <li><strong>Data</strong> — Azure SQL Managed Instance (relational) + Cosmos DB (NoSQL) with private endpoints</li>
+          <li><strong>Secrets</strong> — Azure Key Vault with Managed Identity access, no connection strings in code</li>
+          <li><strong>Networking</strong> — Hub-spoke VNet, subnets per tier, NSGs, no public IPs on backends</li>
+          <li><strong>Observability</strong> — Azure Monitor, Log Analytics Workspace, Application Insights, alerts</li>
+          <li><strong>DR</strong> — geo-redundant storage, paired regions, RTO/RPO defined per service tier</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">How does Azure Key Vault integrate with AKS workloads and why is it important?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Integration via the <strong>Secrets Store CSI Driver</strong> (Azure Key Vault Provider):
+        <ul>
+          <li>AKS pod uses a Managed Identity (Workload Identity or Pod Identity)</li>
+          <li>CSI driver mounts secrets as files or environment variables at pod start</li>
+          <li>No secrets in Kubernetes Secrets objects (which are base64, not encrypted by default)</li>
+          <li>Auto-rotation: CSI driver can sync updated secret values without pod restart</li>
+          <li>Audit trail: every access is logged in Key Vault diagnostics → HIPAA ready</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">What is the difference between Azure App Services, Azure Functions, and AKS — when would you use each?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>App Services</strong> — PaaS for web apps/APIs with auto-scaling; best for stateless web apps without deep infra control needs</li>
+          <li><strong>Azure Functions</strong> — serverless, event-driven compute; best for short-lived tasks (queue processors, HTTP triggers, scheduled jobs)</li>
+          <li><strong>AKS</strong> — managed Kubernetes; best for microservices needing custom networking, sidecars, complex scheduling, or long-running workloads</li>
+        </ul>
+        At Quest I'd use Functions for lab result notification triggers, App Services for patient portals, and AKS for core microservices requiring fine-grained control.
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How do you design network security in Azure — explain NSGs, ASGs, private endpoints, and service endpoints.</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>NSGs</strong> — subnet/NIC-level firewall rules; stateful; deny all + explicit allow rules</li>
+          <li><strong>ASGs</strong> — group NICs logically (e.g., "webservers") and write NSG rules against groups instead of IPs</li>
+          <li><strong>Private Endpoints</strong> — bring Azure PaaS (SQL, Storage, Key Vault) into your VNet with a private IP; traffic never leaves Microsoft backbone</li>
+          <li><strong>Service Endpoints</strong> — extend VNet identity to PaaS over Azure backbone, but resource still has public IP (less secure than private endpoint)</li>
+        </ul>
+        Best practice: prefer Private Endpoints for all PaaS in production; use Service Endpoints only where Private Endpoints are not supported.
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">5</span><span class="q-text">How do you implement and manage RBAC and Managed Identities in Azure at scale?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>Define custom roles with least-privilege permissions; avoid Owner/Contributor at subscription scope</li>
+          <li>Use <strong>Azure AD groups</strong> for role assignments — assign roles to groups, not individuals</li>
+          <li>For services: assign <strong>System-Assigned Managed Identity</strong> per resource or <strong>User-Assigned</strong> where shared identity is needed</li>
+          <li>Manage all RBAC assignments via Terraform (<code>azurerm_role_assignment</code>) so they are code-reviewed and auditable</li>
+          <li>Use <strong>Azure Policy</strong> to detect and remediate non-compliant RBAC configurations automatically</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">6</span><span class="q-text">What Azure monitoring and observability tools do you use and how do you build actionable alerts?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Azure Monitor</strong> — centralised metrics and logs platform</li>
+          <li><strong>Log Analytics Workspace</strong> — KQL queries for incident investigation</li>
+          <li><strong>Application Insights</strong> — distributed tracing, performance counters, custom events for apps</li>
+          <li><strong>Azure Alerts</strong> — metric/log-based; alert → Action Group → PagerDuty / Teams / auto-remediation runbook</li>
+          <li><strong>Workbooks + Dashboards</strong> — real-time visibility for SRE teams</li>
+          <li>Good alerts: actionable, low false-positive rate, link to runbook, include context (affected resource, threshold, time)</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- IaC -->
+<section class="section iac" id="iac">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#a78bfa,#7c3aed)">🏗</div>
+    Infrastructure as Code — Terraform
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#a78bfa">Terraform Design, State &amp; Best Practices</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">How do you structure Terraform code for a large Azure project with multiple environments?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Recommended structure:
+        <ul>
+          <li><strong>Reusable modules</strong> in <code>modules/</code> (e.g., <code>modules/aks</code>, <code>modules/keyvault</code>)</li>
+          <li><strong>Environment roots</strong> in <code>environments/dev</code>, <code>environments/staging</code>, <code>environments/prod</code></li>
+          <li>Each environment calls modules with different variable values via <code>.tfvars</code> files</li>
+          <li><strong>Remote state</strong> per environment in Azure Blob Storage with state locking via Azure Blob lease</li>
+          <li>Module versioning using Git tags + Terraform Registry source references</li>
+          <li>Validate with <code>terraform validate</code>, lint with <code>tflint</code>, security scan with <code>checkov</code> or <code>tfsec</code></li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">Explain Terraform state — what problems can arise and how do you manage them in a team?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>State</strong> = Terraform's source of truth about real infrastructure; maps config to deployed resources</li>
+          <li><strong>Remote state</strong> in Azure Blob Storage: <code>backend "azurerm"</code> block; state is encrypted at rest</li>
+          <li><strong>State locking</strong>: Azure Blob lease prevents concurrent modifications; avoids state corruption</li>
+          <li><strong>Drift</strong>: manual changes outside Terraform cause drift; run <code>terraform plan</code> in CI to detect</li>
+          <li><strong>State manipulation</strong>: use <code>terraform state mv</code> / <code>terraform import</code> carefully; always take a backup first</li>
+          <li><strong>Sensitive data</strong>: state can contain secrets — enable server-side encryption + restrict blob access via RBAC</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">How do you write a reusable Terraform module for AKS with best practices?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Key elements:
+        <ul>
+          <li><code>variables.tf</code> with clear types, descriptions, and validation blocks</li>
+          <li><code>main.tf</code> using <code>azurerm_kubernetes_cluster</code> with <strong>system node pool</strong> + separate <strong>user node pools</strong></li>
+          <li>Managed Identity for kubelet; OIDC issuer enabled for Workload Identity</li>
+          <li>Azure CNI with private cluster option; node pool autoscaler enabled</li>
+          <li><code>outputs.tf</code> exposing cluster name, OIDC URL, kube config ID</li>
+          <li>Defaults set conservatively; let callers override for prod</li>
+          <li>Version-pin providers in <code>versions.tf</code></li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How do you integrate Terraform with GitHub Actions for automated infrastructure deployments?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Workflow:
+        <ul>
+          <li><strong>PR trigger</strong>: run <code>terraform fmt -check</code> → <code>tflint</code> → <code>terraform validate</code> → <code>terraform plan</code>; post plan output as PR comment</li>
+          <li><strong>Merge to main</strong>: run <code>terraform apply -auto-approve</code> for dev; require manual approval gate for prod</li>
+          <li><strong>Auth</strong>: use OIDC federation between GitHub Actions and Azure (no long-lived secrets); <code>azure/login</code> action with Workload Identity</li>
+          <li><strong>Environment protection rules</strong>: prod requires approved reviewer before apply</li>
+          <li><strong>Drift detection</strong>: scheduled workflow runs <code>terraform plan</code> nightly; alerts on unexpected changes</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">5</span><span class="q-text">What is the difference between terraform import, terraform taint, and terraform state rm — when would you use each?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><code>terraform import</code> — bring existing Azure resource under Terraform management; use when resource was created manually and you want IaC control</li>
+          <li><code>terraform taint</code> (deprecated → <code>terraform apply -replace</code>) — force replacement of a specific resource on next apply; use when a resource is degraded but Terraform doesn't detect change</li>
+          <li><code>terraform state rm</code> — remove resource from state without destroying it; use when you want Terraform to stop managing a resource but keep it running (e.g., handing off to another team/tool)</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- CONTAINERS -->
+<section class="section containers" id="containers">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#06d6a0,#059669)">🐳</div>
+    Containers, Kubernetes &amp; AKS
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#06d6a0">Docker, AKS, ACR &amp; Microservices</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">Walk me through your end-to-end flow from Docker image build to running on AKS from Azure Container Registry.</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Build</strong>: GitHub Actions job runs <code>docker build</code> with multi-stage Dockerfile; final image is minimal (distroless or Alpine)</li>
+          <li><strong>Scan</strong>: Trivy or Microsoft Defender for Containers scans the image for CVEs before push</li>
+          <li><strong>Push</strong>: <code>docker push</code> to Azure Container Registry; image tagged with git SHA + semantic version</li>
+          <li><strong>Deploy</strong>: GitHub Actions updates Kubernetes manifest (or Helm values) with new image tag; <code>kubectl apply</code> or Helm upgrade against AKS cluster</li>
+          <li><strong>Rollout</strong>: Kubernetes performs rolling update; readiness probes gate traffic shift; auto-rollback on probe failure</li>
+          <li><strong>Auth</strong>: AKS uses kubelet Managed Identity attached to ACR with <code>AcrPull</code> role — no image pull secret needed</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">How do you manage multiple Kubernetes contexts and namespaces for dev/staging/prod environments?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Separate AKS clusters per environment</strong> (recommended for prod isolation) or namespaces within one cluster for dev/staging</li>
+          <li><code>kubectl config use-context</code> or set <code>KUBECONFIG</code> environment variable in pipelines</li>
+          <li>In GitHub Actions: use <code>azure/aks-set-context</code> action with environment-specific service principal / Workload Identity credentials</li>
+          <li><strong>RBAC per namespace</strong>: developers get <code>edit</code> in dev namespace; read-only in prod</li>
+          <li>Network policies to isolate namespace traffic; resource quotas per namespace to prevent noisy-neighbour issues</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">Explain Kubernetes resource requests and limits — what happens if you don't set them?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Requests</strong> — guaranteed resources reserved for the pod; used by scheduler for node placement</li>
+          <li><strong>Limits</strong> — hard cap; CPU throttled when exceeded; container OOMKilled if memory limit exceeded</li>
+          <li><strong>Without them</strong>: pods treated as <code>BestEffort</code> QoS; first to be evicted under pressure; one pod can starve all others; scheduler cannot optimise placement</li>
+          <li>Best practice: always set both; start with limits = 2× requests; tune with Vertical Pod Autoscaler recommendations</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How do you implement horizontal and vertical auto-scaling in AKS?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>HPA</strong> (Horizontal Pod Autoscaler) — scales pod replicas based on CPU/memory or custom metrics (KEDA for event-driven)</li>
+          <li><strong>VPA</strong> (Vertical Pod Autoscaler) — recommends or auto-adjusts CPU/memory requests per pod; good for right-sizing</li>
+          <li><strong>Cluster Autoscaler</strong> — adds/removes nodes when pods are unschedulable or nodes are underutilised; enabled via AKS node pool config</li>
+          <li><strong>KEDA</strong> — scale to zero for queue-based workloads (e.g., Azure Service Bus triggered workers)</li>
+          <li>Combine: HPA handles traffic spikes → Cluster Autoscaler provisions new nodes → KEDA handles event-driven batch jobs</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">5</span><span class="q-text">What are Kubernetes readiness and liveness probes — how do you configure them correctly?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Liveness</strong> — detects if app is stuck/deadlocked; Kubernetes restarts container on failure. Use for fatal, unrecoverable states only</li>
+          <li><strong>Readiness</strong> — detects if app is ready to receive traffic; removes pod from Service endpoints on failure. Use for warm-up, dependency checks</li>
+          <li><strong>Startup probe</strong> — allows slow-starting containers extra time before liveness kicks in (prevents premature restarts)</li>
+          <li>Configure generous <code>initialDelaySeconds</code> and <code>failureThreshold</code> to avoid flapping</li>
+          <li>Liveness should check minimal internal state; readiness can check DB connectivity, cache warm-up</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">6</span><span class="q-text">How do you write a production-ready multi-stage Dockerfile?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Stage 1 (builder)</strong>: use full SDK image; install deps, compile, run tests</li>
+          <li><strong>Stage 2 (runtime)</strong>: use minimal base (distroless, Alpine, slim); copy only final binary/artefacts from builder</li>
+          <li>Run as <strong>non-root user</strong>: <code>USER appuser</code></li>
+          <li>Pin base image versions: avoid <code>:latest</code></li>
+          <li>Use <code>.dockerignore</code> to exclude <code>.git</code>, <code>node_modules</code>, secrets</li>
+          <li>Layer caching: copy <code>package.json</code> / <code>requirements.txt</code> first, then source code, to maximise cache hits</li>
+          <li>Label image with build metadata: git SHA, build date</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- AI -->
+<section class="section ai" id="ai">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#f472b6,#db2777)">🤖</div>
+    Agentic AI &amp; GitHub Copilot / Google ADK
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#f472b6">AI-Driven DevOps Automation</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">What is Agentic AI in the context of DevOps and what does "self-healing infrastructure" mean?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer"><strong>Agentic AI</strong> = AI systems that autonomously plan, execute, and iterate multi-step tasks without constant human prompting. In DevOps:
+        <ul>
+          <li>An agent monitors alerts → diagnoses root cause → executes remediation runbook → verifies fix → closes incident ticket — autonomously</li>
+          <li><strong>Self-healing</strong>: infrastructure that detects its own failures and corrects them. Examples: AKS restarts failed pods (built-in), but Agentic AI goes further — detects degraded DB performance → runs query optimisation → scales read replicas → notifies SRE with summary</li>
+          <li>Key tools: GitHub Copilot Agent Mode, Google ADK, Azure Logic Apps + Azure OpenAI, event-driven function triggers</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">How would you build a custom AI agent using GitHub Copilot Agent Mode to automate bug fixes in pipelines?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Approach:
+        <ul>
+          <li>Enable GitHub Copilot Agent Mode on the repository</li>
+          <li>Define agent instructions (system prompt) describing the agent's scope and constraints</li>
+          <li>Agent tools: access to repo file system, ability to create branches, run tests, open PRs</li>
+          <li>Trigger: failed CI run → GitHub Action calls Copilot agent with error context</li>
+          <li>Agent analyses stack trace + diff → proposes fix → creates PR → tags for human review</li>
+          <li>Guard rails: agent can only touch files in defined scope; no direct push to main; all changes via PR</li>
+          <li>KPIs: % of agent-suggested fixes accepted, MTTR reduction</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">What is Google ADK (Agent Development Kit) and how does it differ from GitHub Copilot for building DevOps agents?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Google ADK</strong> — open-source Python framework for building multi-agent systems; agents have defined tools, memory, and orchestration; built on Gemini models; good for complex multi-step workflows and tool chaining</li>
+          <li><strong>GitHub Copilot Agent Mode</strong> — deeply integrated into GitHub ecosystem; best for code-centric tasks (PR review, code generation, issue triage, CI fix)</li>
+          <li>ADK is more flexible for <em>custom infrastructure automation</em> (e.g., agent that monitors Azure alerts + triggers Terraform changes); Copilot is better for developer productivity within the IDE/GitHub</li>
+          <li>Can be combined: Copilot for code review agents, ADK for infrastructure orchestration agents</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How would you use AI to build predictive deployment pipelines?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Risk scoring</strong>: ML model trained on historical deployments predicts failure probability based on code diff size, test coverage change, time of day, author history → pipeline pauses high-risk deployments for review</li>
+          <li><strong>Canary automation</strong>: AI monitors canary vs baseline metrics in real-time; auto-promotes or auto-rolls back based on anomaly detection</li>
+          <li><strong>Capacity prediction</strong>: LSTM models on Azure Monitor metrics predict traffic spikes 30 min ahead; pre-scale AKS nodes proactively</li>
+          <li><strong>Test prioritisation</strong>: AI selects minimal relevant test subset based on changed code paths — reduces pipeline duration without coverage loss</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">5</span><span class="q-text">How do you measure and establish KPIs for AI-driven automation adoption across an engineering team?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Adoption</strong>: % of engineers actively using Copilot; # of AI-assisted PRs merged per sprint</li>
+          <li><strong>Quality</strong>: defect rate of AI-assisted code vs human-only baseline; acceptance rate of agent PR suggestions</li>
+          <li><strong>Productivity</strong>: lead time reduction (commit → deploy); manual hours saved by agents per week</li>
+          <li><strong>Incident impact</strong>: MTTR for incidents handled by self-healing agents vs manual</li>
+          <li><strong>Coverage</strong>: % of runbooks automated; # of alert types with automated remediation</li>
+          <li>Report via Azure DevOps dashboards + monthly engineering metrics review with leadership</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- CI/CD -->
+<section class="section cicd" id="cicd">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#fb923c,#ea580c)">⚙️</div>
+    CI/CD — GitHub Actions
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#fb923c">Pipelines, Reusable Workflows &amp; Composite Actions</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">What are reusable workflows and composite actions in GitHub Actions — when do you use each?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Reusable workflows</strong> — full <code>.yml</code> workflow files called from other workflows via <code>uses: org/repo/.github/workflows/deploy.yml@main</code>; run as separate jobs; can have their own secrets and permissions; best for complete pipeline stages (build, test, deploy)</li>
+          <li><strong>Composite actions</strong> — defined in <code>action.yml</code> with multiple <code>run</code> steps; embedded inline in a job (not a separate job); share environment with the calling job; best for grouping related shell steps (e.g., setup + lint + scan)</li>
+          <li>Use reusable workflows for cross-repo pipeline standardisation; composite actions for step-level reuse within a repo</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">How do you implement environment promotion with approval gates in GitHub Actions (dev → staging → prod)?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>Define GitHub <strong>Environments</strong> in repo settings: <code>dev</code>, <code>staging</code>, <code>prod</code></li>
+          <li>Add <strong>required reviewers</strong> and <strong>wait timer</strong> to staging and prod environments</li>
+          <li>In workflow: each deploy job references its environment — GitHub pauses and requests approval before running</li>
+          <li>Chaining: <code>needs: deploy-dev</code> → <code>needs: deploy-staging</code> → <code>needs: deploy-prod</code> with environment gates between</li>
+          <li>Combine with branch protection: prod deploy only from <code>main</code>; staging from <code>release/*</code></li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">How do you securely authenticate GitHub Actions to Azure without storing long-lived credentials?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Use <strong>OIDC (OpenID Connect) federation</strong>:
+        <ul>
+          <li>Create an Azure AD App Registration + Federated Credential pointing to GitHub repo/branch/env</li>
+          <li>Grant the app the required Azure RBAC roles (e.g., Contributor on specific resource group)</li>
+          <li>In workflow: add <code>permissions: id-token: write</code>; use <code>azure/login</code> action with <code>client-id</code>, <code>tenant-id</code>, <code>subscription-id</code></li>
+          <li>GitHub issues a short-lived OIDC token; Azure validates it — <strong>no client secret or password ever stored</strong></li>
+          <li>Scoped per environment: prod federated credential only trusts <code>environment:prod</code> — prevents dev workflows from accessing prod</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How do you optimise GitHub Actions pipeline performance — reduce build times significantly?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Job parallelisation</strong>: split test suites across matrix jobs (sharding)</li>
+          <li><strong>Caching</strong>: <code>actions/cache</code> for <code>node_modules</code>, pip packages, Maven local repo, Docker layers</li>
+          <li><strong>Docker layer caching</strong>: <code>cache-from</code> / <code>cache-to</code> with GitHub Actions cache or ACR</li>
+          <li><strong>Conditional steps</strong>: skip expensive steps on doc-only changes using path filters</li>
+          <li><strong>Self-hosted runners</strong>: Azure VMSS-backed runners with pre-baked tooling images eliminate tool installation time</li>
+          <li><strong>Artefact reuse</strong>: build once, promote the same artefact through environments instead of rebuilding</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">5</span><span class="q-text">Describe a CI/CD pipeline design for deploying a microservice to AKS end-to-end.</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Pipeline stages:
+        <ul>
+          <li><strong>CI</strong>: lint → unit tests → integration tests → <code>docker build</code> → Trivy image scan → push to ACR with SHA tag</li>
+          <li><strong>CD Dev</strong>: update Helm values file with new image tag → <code>helm upgrade --install</code> on dev AKS namespace → smoke tests</li>
+          <li><strong>CD Staging</strong>: environment approval gate → deploy to staging → integration/E2E tests → performance test</li>
+          <li><strong>CD Prod</strong>: reviewer approval → canary deploy (10% traffic) → monitor error rate 10 min → full rollout or auto-rollback</li>
+          <li>Notifications: Teams webhook on success/failure; PR status check updates at each stage</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- SCRIPTING -->
+<section class="section scripting" id="scripting">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#ffd166,#d97706)">🐍</div>
+    Python Scripting for DevOps
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#ffd166">Automation, Azure SDK &amp; Deployment Scripts</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">How do you use Python with the Azure SDK to automate resource management tasks?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>Install: <code>pip install azure-mgmt-compute azure-mgmt-network azure-identity</code></li>
+          <li>Auth: <code>DefaultAzureCredential()</code> — tries Managed Identity → Env vars → CLI; no hard-coded secrets</li>
+          <li>Example: list all VMs in a subscription, find ones stopped for 7 days, deallocate and tag with "auto-shutdown"</li>
+          <li>Use <code>azure-mgmt-resource</code> for policy, RBAC; <code>azure-monitor-query</code> for Log Analytics queries</li>
+          <li>Structure scripts as functions with proper error handling; use <code>logging</code> not <code>print</code>; return exit codes for CI integration</li>
+          <li>Run as Azure Functions (timer trigger) or GitHub Actions step</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">Write a Python script pattern to rotate secrets in Azure Key Vault and update dependent services.</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Pattern:
+        <ul>
+          <li>Trigger: Azure Event Grid fires when secret is near expiry → Azure Function runs Python handler</li>
+          <li>Generate new secret value (e.g., new DB password via Azure SDK)</li>
+          <li><code>SecretClient.set_secret(name, new_value)</code> → creates new version in Key Vault</li>
+          <li>Dependent services using CSI Driver / Key Vault references auto-pick up new version</li>
+          <li>For services needing restart: use <code>kubernetes</code> Python client to rolling-restart affected deployments</li>
+          <li>Send Teams notification with rotation summary; log to Log Analytics via HTTP Data Collector API</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">How do you write maintainable, production-grade Python scripts for DevOps automation?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Structure</strong>: <code>main()</code> entry point; separate functions for each concern; no logic in global scope</li>
+          <li><strong>Config</strong>: use environment variables via <code>os.getenv()</code>; never hardcode values</li>
+          <li><strong>Error handling</strong>: specific <code>except</code> clauses; retry logic with <code>tenacity</code> for transient Azure API errors</li>
+          <li><strong>Logging</strong>: <code>structlog</code> or <code>logging</code> with JSON formatter; include correlation IDs</li>
+          <li><strong>Testing</strong>: unit tests with <code>pytest</code>; mock Azure SDK calls with <code>unittest.mock</code></li>
+          <li><strong>Packaging</strong>: <code>pyproject.toml</code> + <code>poetry</code> or <code>pip-tools</code> for reproducible deps; pin exact versions</li>
+          <li><strong>Linting</strong>: <code>ruff</code> + <code>mypy</code> type checking in CI</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How would you use Python to parse and act on Azure Monitor alert payloads in a serverless function?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>Azure Monitor alert fires → Action Group calls Azure Function HTTP trigger with JSON payload</li>
+          <li>Parse payload: extract <code>alertRule</code>, <code>affectedResource</code>, <code>severity</code>, <code>firedDateTime</code></li>
+          <li>Route by alert rule name to specific remediation function (e.g., high CPU → scale out AKS node pool)</li>
+          <li>Use <code>azure-mgmt-containerservice</code> to call <code>agent_pools.begin_create_or_update</code> with increased count</li>
+          <li>Post result to Teams channel; update Azure DevOps work item with incident log</li>
+          <li>Idempotency: check current state before acting to prevent double-scaling</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- DEVSECOPS -->
+<section class="section devsecops" id="devsecops">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#ff6b6b,#dc2626)">🔒</div>
+    DevSecOps
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#ff6b6b">SAST, Secrets Management &amp; Compliance</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">How do you embed security into every CI/CD pipeline without slowing down developer velocity?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">Shift-left security strategy:
+        <ul>
+          <li><strong>Pre-commit hooks</strong>: <code>detect-secrets</code>, <code>gitleaks</code> to catch secrets before push</li>
+          <li><strong>PR stage</strong>: SAST with CodeQL or Semgrep (fast, runs in parallel with tests); SCA (dependency scan) with Dependabot or Snyk</li>
+          <li><strong>Build stage</strong>: container image scanning with Trivy or Microsoft Defender; IaC scanning with <code>checkov</code></li>
+          <li><strong>Deploy stage</strong>: OPA/Gatekeeper admission controller in AKS blocks non-compliant manifests</li>
+          <li><strong>Runtime</strong>: Microsoft Defender for Containers; Azure Policy continuous compliance</li>
+          <li>Keep security feedback fast and actionable; block only high-severity findings on PR merge; warn on medium</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">What is SAST and how is it different from DAST? Which tools do you use?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>SAST</strong> (Static Application Security Testing) — analyses source code without executing it; finds injection flaws, insecure patterns, hardcoded secrets; runs in CI on every PR; tools: CodeQL, Semgrep, SonarQube</li>
+          <li><strong>DAST</strong> (Dynamic Application Security Testing) — tests running application; simulates attacker; finds auth issues, XSS, CSRF; runs in staging; tools: OWASP ZAP, Burp Suite</li>
+          <li>Both are complementary; SAST is faster and cheaper in CI; DAST catches runtime issues SAST misses</li>
+          <li>For Quest (healthcare): HIPAA requires regular security testing; both SAST and DAST in the pipeline satisfies that</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">How do you handle secrets management across Dev, Staging, and Production environments?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>Separate Key Vault instances per environment (dev-kv, staging-kv, prod-kv) with separate access policies</li>
+          <li>CI/CD pipeline uses OIDC to access only the environment-specific vault it is deploying to</li>
+          <li>AKS workloads access secrets via Workload Identity + CSI Driver — no secrets in YAML manifests</li>
+          <li>GitHub Actions secrets for pipeline-level tokens; scoped per environment so prod secrets not accessible from dev jobs</li>
+          <li>Regular secret rotation schedule + expiry alerts; rotation automation via Azure Functions</li>
+          <li>Audit: Key Vault access logs sent to Log Analytics; alert on unexpected access patterns</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How do you use Azure Policy and OPA/Gatekeeper to enforce compliance guardrails?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Azure Policy</strong>: applies at Azure Resource Manager level; built-in policies for HIPAA/NIST; deny or audit non-compliant resources (e.g., storage without encryption, public IP on AKS nodes)</li>
+          <li><strong>OPA Gatekeeper</strong>: Kubernetes admission controller; custom ConstraintTemplates (Rego) to enforce policies at pod creation (e.g., reject images not from ACR, require resource limits, block privileged containers)</li>
+          <li>Both are <em>preventive</em> (deny at creation) vs Azure Defender which is <em>detective</em> (alerts after fact)</li>
+          <li>Manage policies as code via Terraform; test with <code>conftest</code> (OPA) in CI before deployment</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- HR -->
+<section class="section hr" id="hr">
+  <div class="section-title">
+    <div class="icon" style="background:linear-gradient(135deg,#34d399,#059669)">🙋</div>
+    HR &amp; Behavioural Round
+  </div>
+  <div class="qa-group">
+    <div class="qa-group-title" style="color:#34d399">Leadership, Collaboration &amp; Situational Questions</div>
+
+    <details>
+      <summary><span class="q-num">1</span><span class="q-text">Tell me about a time you led the adoption of a new technology across an engineering team.</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">STAR framework:
+        <ul>
+          <li><strong>Situation</strong>: Team was using manual Azure portal deployments with no IaC, causing environment drift and slow releases</li>
+          <li><strong>Task</strong>: Lead adoption of Terraform across 5 engineers with varying cloud backgrounds</li>
+          <li><strong>Action</strong>: Built starter module library with examples; ran 3 hands-on workshops; created runbooks; pair-programmed with reluctant engineers; set a 30-day "Terraform first" policy for all new resources</li>
+          <li><strong>Result</strong>: 100% of new infra provisioned via Terraform within 6 weeks; deployment time reduced from days to minutes; zero configuration drift incidents in 3 months</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">2</span><span class="q-text">Describe how you handle a situation where a security issue is found in production at 11 PM.</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li><strong>Immediate triage</strong>: assess severity — is data exposed? Is exploit active? Declare incident severity level</li>
+          <li><strong>Contain</strong>: isolate affected service (NSG deny rule, AKS network policy, feature flag off); prevent further exposure</li>
+          <li><strong>Communicate</strong>: notify security team, on-call lead, and management per incident runbook; log timeline</li>
+          <li><strong>Investigate</strong>: pull logs from Log Analytics; identify root cause; check for lateral movement</li>
+          <li><strong>Remediate</strong>: patch → test in staging → deploy via emergency pipeline → verify</li>
+          <li><strong>Post-incident</strong>: blameless post-mortem within 48h; add SAST rule or IaC check to prevent recurrence; update runbook</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">3</span><span class="q-text">How do you mentor junior engineers and build a DevSecOps culture in a team?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>Regular 1:1 check-ins; identify growth areas and assign stretch tasks with support</li>
+          <li>Code review as a teaching tool: explain the <em>why</em> behind security and IaC feedback, not just what to change</li>
+          <li>Internal tech talks: monthly "DevSecOps clinic" covering new threats, Azure updates, AI tools</li>
+          <li>Pair programming on complex Terraform modules or pipeline work</li>
+          <li>Make security non-threatening: blameless culture, emphasise guardrails catch mistakes, not blame people</li>
+          <li>Celebrate wins: share metrics on how team's security posture improved; recognition for adopting AI tools</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">4</span><span class="q-text">How do you prioritise competing demands — urgent production issues vs strategic platform improvements?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>Triage production issues by SLA impact immediately; delegate if possible while continuing strategic work</li>
+          <li>Use an engineering backlog with explicit capacity split: e.g., 60% feature/strategic, 30% reliability/tech debt, 10% incidents</li>
+          <li>Communicate trade-offs transparently to product owners: "fixing this now delays X by Y days"</li>
+          <li>Use the iron triangle consciously: scope, schedule, or resource; never silently sacrifice quality</li>
+          <li>Build resilience so incidents reduce over time: investing in self-healing infra and runbook automation reduces future fire-fighting</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="q-num">5</span><span class="q-text">Where do you see AI and DevOps heading in the next 2–3 years, and how are you positioning yourself?</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></summary>
+      <div class="answer">
+        <ul>
+          <li>AI agents will handle 70%+ of routine DevOps tasks: incident response, routine deployments, code review feedback</li>
+          <li>The DevOps engineer role shifts from executor to <em>agent architect</em> — designing, governing, and improving AI agents</li>
+          <li>Platform engineering + AI: internal developer platforms (Backstage, etc.) will be AI-native</li>
+          <li>Security co-pilots will auto-remediate most SAST findings before PRs even open</li>
+          <li>My positioning: actively building with GitHub Copilot Agent Mode and Google ADK now; contributing to Agentic DevOps patterns; focused on the intersection of cloud reliability and AI autonomy</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer class="page-footer">
+  Quest Diagnostics — Senior DevOps Engineer Interview Prep &nbsp;|&nbsp;
+  <a href="interview.html" style="color:var(--accent-2);text-decoration:none">← Back to Hub</a>
+</footer>
+
+<script src="assets/scripts/common.js"></script>
+
+</body>
+</html>
